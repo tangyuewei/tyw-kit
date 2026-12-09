@@ -140,6 +140,8 @@
     const foot = $('#footTools');
     if (foot) foot.textContent = tr('ui.footer', '本地运行 · 隐私优先 · {n} TOOLS / {m} 分类')
       .replace('{n}', T.tools.length).replace('{m}', Object.keys(T.categories).length);
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.content = tr('ui.metaDesc', '').replace('{n}', T.tools.length);
   }
 
   function match(t, q) {

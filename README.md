@@ -5,7 +5,7 @@
 **给 AI 编程用的「上下文工作台」——把需求、代码、Diff、配置加工成 Agent 能直接吃的结构化输入。**
 
 [![Deploy](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml/badge.svg)](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml)
-[![Tools](https://img.shields.io/badge/tools-72-brightgreen.svg)](#工具矩阵)
+[![Tools](https://img.shields.io/badge/tools-98-brightgreen.svg)](#工具矩阵)
 [![i18n](https://img.shields.io/badge/i18n-中文%20%2F%20English-orange.svg)](#中英文与移动端)
 
 [在线使用](https://tools.tangyuewei.com) · [报告问题](https://github.com/tangyuewei/tyw-kit/issues)
@@ -27,7 +27,7 @@
 
 ## 亮点功能
 
-### AI 编程工具（8 个）
+### AI 编程工具（16 个）
 
 | 工具 | 作用 |
 |---|---|
@@ -39,52 +39,60 @@
 | Spec 骨架生成器 | 一句话需求 → `spec.md` / `plan.md` / `tasks.md` 三件套 |
 | Schema 转换器 | JSON ↔ YAML ↔ TS interface / JSON Schema 多向转换 |
 | 正则解释器 | 逐段词法解释、flags 说明与回溯风险提示 |
+| Prompt 结构检查 | 七段式完整度、未填变量与模糊词检测 |
+| 验收标准生成器 | 需求 → Given/When/Then 验收项与非目标 |
+| 测试矩阵生成器 | 接口签名 → JUnit / pytest 四类测试骨架 |
+| PR 描述生成器 | diff / commit → 变更、影响、验证、回滚四段 |
+| CHANGELOG 生成器 | Conventional Commits → 分组版本条目 |
+| 上下文包体检 | 敏感信息、重复文件与 Token 预算扫描 |
+| MCP 配置生成器 | stdio / http 两类 `mcpServers` 片段 |
+| SKILL.md 校验器 | frontmatter、章节、示例与长行检查 |
 
-### 传统开发工具（64 个）
+### 传统开发工具（82 个）
 
 覆盖前端、后端、运维、数据编解码、文本处理、生成器、开发参考八大分类，详见下方工具矩阵。
 
 ## 工具矩阵
 
 <details>
-<summary><b>AI 编程 · 8</b></summary>
+<summary><b>AI 编程 · 16</b></summary>
 
-Prompt 构造器 · Token 预算器 · 上下文打包器 · Agent 配置生成器 · Diff 交接生成器 · Spec 骨架生成器 · Schema 转换器 · 正则解释器
-
-</details>
-
-<details>
-<summary><b>前端工具 · 12</b></summary>
-
-HTML 实体 · CSS 单位转换 · 颜色与渐变生成 · Flex / Grid 代码生成 · CSS 压缩 / 格式化 · User-Agent 解析 · HTTP 状态码速查 · npm 版本号比较 · URL 解析与重建 · URL Slug 生成 · 设备与环境信息 · SVG 占位图生成
+Prompt 构造器 · Token 预算器 · 上下文打包器 · Agent 配置生成器 · Diff 交接生成器 · Spec 骨架生成器 · Schema 转换器 · 正则解释器 · Prompt 结构检查 · 验收标准生成器 · 测试矩阵生成器 · PR 描述生成器 · CHANGELOG 生成器 · 上下文包体检 · MCP 配置生成器 · SKILL.md 校验器
 
 </details>
 
 <details>
-<summary><b>后端工具 · 16</b></summary>
+<summary><b>前端工具 · 13</b></summary>
 
-URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码 · Spring 配置互转 · 配置脱敏 · Maven 命令生成 · Maven 镜像配置 · 本地 JAR 安装 · 依赖树命令
-
-</details>
-
-<details>
-<summary><b>运维工具 · 17</b></summary>
-
-Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成 · SSH 命令生成 · 文件上传 / 下载 · SSH Config 生成 · 防火墙端口规则 · MySQL 客户端命令 · Redis 客户端命令 · Java 启停脚本
+HTML 实体 · CSS 单位转换 · 颜色与渐变生成 · Flex / Grid 代码生成 · CSS 压缩 / 格式化 · User-Agent 解析 · HTTP 状态码速查 · npm 版本号比较 · URL 解析与重建 · URL Slug 生成 · 设备与环境信息 · SVG 占位图生成 · WCAG 对比度检查
 
 </details>
 
 <details>
-<summary><b>数据编解码 · 12</b></summary>
+<summary><b>后端工具 · 22</b></summary>
 
-JSON 工具箱 · Base64 编解码 · JWT 解码 · 哈希计算 · 整数进制转换 · 列表转换 · JSON 与 CSV 互转 · XML 格式化 · YAML 格式化 · TOML 与 JSON 互转 · 文件与 Base64 互转 · Markdown 转 HTML
+URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码 · Spring 配置互转 · 配置脱敏 · Maven 命令生成 · Maven 镜像配置 · 本地 JAR 安装 · 依赖树命令 · Cron 生成器 / 校验 · Mapper ↔ XML 骨架 · EXPLAIN 字段解读 · JVM 参数生成器 · Nacos 配置片段 · curl 命令生成器
 
 </details>
 
 <details>
-<summary><b>文本处理 · 3 / 生成器 · 4</b></summary>
+<summary><b>运维工具 · 21</b></summary>
 
-文本工具箱 · 正则测试器 · 文本 Diff ｜ UUID 生成器 · 密码生成器 · 时间戳转换 · 颜色转换
+Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成 · SSH 命令生成 · 文件上传 / 下载 · SSH Config 生成 · 防火墙端口规则 · MySQL 客户端命令 · Redis 客户端命令 · Java 启停脚本 · IPv4 子网计算器 · docker run → Compose · systemd unit 生成器 · 日志模式提取与脱敏
+
+</details>
+
+<details>
+<summary><b>数据编解码 · 16</b></summary>
+
+JSON 工具箱 · Base64 编解码 · JWT 解码 · 哈希计算 · 整数进制转换 · 列表转换 · JSON 与 CSV 互转 · XML 格式化 · YAML 格式化 · TOML 与 JSON 互转 · 文件与 Base64 互转 · Markdown 转 HTML · JSONPath 测试器 · JSON 差异对照 · CSV → SQL INSERT · 双语词条对齐检查
+
+</details>
+
+<details>
+<summary><b>文本处理 · 5 / 生成器 · 5</b></summary>
+
+文本工具箱 · 正则测试器 · 文本 Diff · Markdown 目录生成 · Commit Message 校验 ｜ UUID 生成器 · 密码生成器 · 时间戳转换 · 颜色转换 · .gitignore 生成器
 
 </details>
 
@@ -108,7 +116,7 @@ index.html                  页面入口与静态文案（data-i18n 标记）
 assets/css/main.css         视觉系统、响应式、reduced-motion 降级
 assets/js/core.js           工具注册中心、UI 助手、i18n 基础设施
 assets/js/app.js            首页渲染、分类/Tab/搜索、命令面板、hash 路由
-assets/js/tools/*.js        16 个工具模块 + 1 个 P0 公共助手，按分类组织
+assets/js/tools/*.js        21 个工具模块 + 2 个公共助手（P0 / Roadmap），按分类组织
 ```
 
 - **工具注册**：`window.TywKit.register({ id, name, desc, icon, tags, category, html, init })`。
@@ -118,7 +126,7 @@ assets/js/tools/*.js        16 个工具模块 + 1 个 P0 公共助手，按分�
 
 ## 中英文与移动端
 
-- **双语**：右上角 `EN` / `中` 切换，`localStorage` 持久化；zh/en 各 **1945** 条词条一一对应，搜索关键词双语可命中。
+- **双语**：右上角 `EN` / `中` 切换，`localStorage` 持久化；zh/en 各 **2656** 条词条一一对应，搜索关键词双语可命中。
 - **纯数据不翻译**：HTTP 状态码说明、命令速查、端口表、GBK 字库等静态数据保留原文；示例输入（如「你好 tyw」）保持原样。
 - **移动端**：覆盖 320–820px，双栏转单列、统计 2×2、chip 横滚、按钮 ≥44px、输入字号统一 16px（防止 iOS Safari 聚焦缩放）。
 - **可访问性**：支持 `prefers-reduced-motion` 降级，动效关闭后内容依然完整可见。
@@ -133,7 +141,7 @@ npm run test:watch   # 开发时监听文件变化
 
 测试在 happy-dom 中按 `index.html` 的顺序加载真实工具脚本，通过渲染工具 HTML、调用 `init()`、点击按钮 / 触发 input 事件断言输出，覆盖纯本地转换、边界条件与 i18n 渲染。测试不改动生产代码，也不需要网络。
 
-验收采用浏览器实测：遍历全部 72 工具的 `[data-a]` 按钮，默认输入与清空输入各触发一轮（覆盖成功与错误分支），检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。新增的 13 个 P0 工具另有 20 项专项单测，覆盖命令模板、风险确认、i18n 与静态接入。
+当前 **120/120 通过**：原有 37 项（17 基础 + 20 P0 专项）+ 扩展规划 83 项（26 个新工具每个含成功 / 边界 / 错误三类用例，另有注册、脚本链、双语键一致性与双轮按钮遍历）。验收遍历全部 98 工具的渲染与 `init()`，并对 26 个新工具执行默认输入与清空输入双轮按钮遍历，检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。
 
 ## 部署
 
@@ -161,6 +169,13 @@ npm run test:watch   # 开发时监听文件变化
 | 文件 | 说明 |
 |---|---|
 | `assets/js/tools/ai.js` | 8 个 AI 编程工具、角色/场景模板、双层翻译机制 |
+| `assets/js/tools/roadmap-common.js` | 扩展工具工厂：i18n 词条注册、表单构造、运行 / 复制 / 清空 |
+| `assets/js/tools/ai-workflow.js` | 8 个 AI 闭环工具（检查 / 验收 / 测试矩阵 / PR / CHANGELOG / 体检 / MCP / Skill） |
+| `assets/js/tools/backend-extra.js` | 6 个后端工具（Cron / MyBatis / EXPLAIN / JVM / Nacos / curl） |
+| `assets/js/tools/ops-extra.js` | 4 个运维工具（CIDR / Compose / systemd / 日志脱敏） |
+| `assets/js/tools/data-extra.js` | 4 个数据工具（JSONPath / JSON Diff / CSV→SQL / i18n 对齐） |
+| `assets/js/tools/text-extra.js` | 3 个文本与生成工具（TOC / Commit 校验 / gitignore） |
+| `assets/js/tools/frontend-extra.js` | WCAG 对比度检查 |
 | `assets/js/tools/convert.js` | 8 个数据转换工具（进制/列表/CSV/XML/YAML/TOML/文件/Markdown） |
 | `assets/js/tools/web.js` | 5 个 Web/设备工具（URL 解析/Slug/Basic Auth/设备信息/SVG） |
 | `assets/js/tools/{frontend,backend,ops}.js` | 前端 12 / 后端 10 / 运维 10 个传统工具 |

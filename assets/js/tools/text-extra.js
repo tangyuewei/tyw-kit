@@ -1,0 +1,133 @@
+(function () {
+  'use strict';
+
+  const reg = window.TywKitRoadmap.reg;
+  const lines = s => String(s || '').split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+
+  reg({
+    id: 'markdown-toc', icon: 'MT', category: 'text', tags: ['markdown', 'toc', '目录', '锚点', '文档'],
+    i18n: {
+      zh: {
+        name: 'Markdown 目录生成', desc: '标题 → GitHub 风格锚点目录', title: 'Markdown 目录生成',
+        workDesc: '按标题层级生成目录，重复标题自动追加 -1 / -2 后缀。',
+        ph: '粘贴 Markdown 文档…', 'btn.run': '生成', 'stat.done': '已生成 {n} 个目录项', 'stat.empty': '请输入 Markdown 内容',
+        'r.item': '{indent}- [{title}](#{slug})', 'r.none': '未发现标题。'
+      },
+      en: {
+        name: 'Markdown TOC Generator', desc: 'Headings → GitHub-style anchor table of contents', title: 'Markdown TOC Generator',
+        workDesc: 'Generates a nested TOC; duplicate headings get -1 / -2 suffixes.',
+        ph: 'Paste a Markdown document…', 'btn.run': 'Generate', 'stat.done': 'Generated {n} TOC entries', 'stat.empty': 'Enter Markdown content',
+        'r.item': '{indent}- [{title}](#{slug})', 'r.none': 'No headings found.'
+      }
+    },
+    compute({ text, L, I }) {
+      const arr = String(text || '').split(/\r?\n/);
+      const headings = arr.map(line => line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/)).filter(Boolean)
+        .map(m => ({ level: m[1].length, title: m[2].trim() }));
+      if (!headings.length) return { out: '', stat: L('未发现标题。', 'r.none'), cls: 'warn' };
+      const used = {};
+      const out = headings.map(h => {
+        let slug = h.title.toLowerCase().trim()
+          .replace(/[`*_~[\]()>#]/g, '')
+          .replace(/[^\w\u4e00-\u9fa5\s-]/g, '')
+          .replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '') || 'section';
+        used[slug] = (used[slug] || 0) + 1;
+        if (used[slug] > 1) slug = slug + '-' + (used[slug] - 1);
+        return I('r.item', 'r.item', { indent: '  '.repeat(Math.max(0, h.level - 1)), title: h.title, slug });
+      }).join('\n');
+      return { out, stat: I('已生成 {n} 个目录项', 'stat.done', { n: headings.length }), cls: 'ok' };
+    }
+  });
+
+  reg({
+    id: 'conventional-commit-lint', icon: 'CC', category: 'text', tags: ['commit', 'conventional', 'git', '校验', '规范'],
+    i18n: {
+      zh: {
+        name: 'Commit Message 校验', desc: '检查 Conventional Commits 格式与长度', title: 'Commit Message 校验',
+        workDesc: '逐项检查 type、scope、subject 与长度，输出可执行的修复建议。',
+        ph: 'feat(api): 新增用户查询接口', 'btn.run': '校验', 'stat.done': '校验通过', 'stat.fail': '校验未通过 · {n} 项问题', 'stat.empty': '请输入提交标题',
+        'c.type': 'type 合法（feat / fix / refactor / docs / test / chore / perf / ci）',
+        'c.format': '格式符合 type(scope): subject',
+        'c.length': '标题长度 ≤ 72 字符',
+        'c.period': 'subject 末尾无句号',
+        'r.ok': '[通过] {m}', 'r.bad': '[不通过] {m}'
+      },
+      en: {
+        name: 'Commit Message Lint', desc: 'Check Conventional Commits format and length', title: 'Commit Message Lint',
+        workDesc: 'Checks type, scope, subject and length with actionable fixes.',
+        ph: 'feat(api): add user query endpoint', 'btn.run': 'Lint', 'stat.done': 'Lint passed', 'stat.fail': 'Lint failed · {n} issues', 'stat.empty': 'Enter a commit subject',
+        'c.type': 'valid type (feat / fix / refactor / docs / test / chore / perf / ci)',
+        'c.format': 'matches type(scope): subject',
+        'c.length': 'subject is at most 72 characters',
+        'c.period': 'subject has no trailing period',
+        'r.ok': '[OK] {m}', 'r.bad': '[FAIL] {m}'
+      }
+    },
+    compute({ text, L, I }) {
+      const s = String(text || '').trim();
+      if (!s) return { out: '', stat: L('请输入提交标题', 'stat.empty'), cls: 'warn' };
+      const m = s.match(/^([a-z]+)(\([^)]+\))?(!)?:\s+(.+)$/i);
+      const allowed = ['feat', 'fix', 'refactor', 'docs', 'test', 'chore', 'perf', 'ci'];
+      const checks = [
+        [!!m && allowed.indexOf(String(m[1]).toLowerCase()) >= 0, 'c.type'],
+        [!!m, 'c.format'],
+        [s.length <= 72, 'c.length'],
+        [!/\.$/.test(s), 'c.period']
+      ];
+      const out = checks.map(c => I(c[0] ? 'r.ok' : 'r.bad', c[0] ? 'r.ok' : 'r.bad', { m: L(c[1], c[1]) })).join('\n');
+      const bad = checks.filter(c => !c[0]).length;
+      return { out, stat: bad ? I('校验未通过 · {n} 项问题', 'stat.fail', { n: bad }) : L('校验通过', 'stat.done'), cls: bad ? 'warn' : 'ok' };
+    }
+  });
+
+  reg({
+    id: 'gitignore-gen', icon: 'GI', category: 'gen', tags: ['gitignore', 'git', '模板', '生成器', '项目'],
+    i18n: {
+      zh: {
+        name: '.gitignore 生成器', desc: '按技术栈勾选生成忽略规则', title: '.gitignore 生成器',
+        workDesc: '勾选常用技术栈与工具，生成可直接保存的 .gitignore 规则。',
+        ph: '可选：追加自定义规则，每行一条…', 'btn.run': '生成', 'stat.done': '已生成 {n} 条规则', 'stat.empty': '请至少勾选一项',
+        'opt.java': 'Java / Maven', 'opt.node': 'Node.js', 'opt.python': 'Python', 'opt.go': 'Go',
+        'opt.ide': 'IDE', 'opt.os': '操作系统', 'opt.docker': 'Docker / 本地环境', 'opt.logs': '日志与临时文件',
+        'r.header': '# Generated by TywKit · review before use'
+      },
+      en: {
+        name: '.gitignore Generator', desc: 'Pick a stack and generate ignore rules', title: '.gitignore Generator',
+        workDesc: 'Select common stacks and tools to build a ready-to-save .gitignore file.',
+        ph: 'Optional: extra rules, one per line…', 'btn.run': 'Generate', 'stat.done': 'Generated {n} rules', 'stat.empty': 'Select at least one option',
+        'opt.java': 'Java / Maven', 'opt.node': 'Node.js', 'opt.python': 'Python', 'opt.go': 'Go',
+        'opt.ide': 'IDE', 'opt.os': 'OS files', 'opt.docker': 'Docker / local env', 'opt.logs': 'Logs and temp files',
+        'r.header': '# Generated by TywKit · review before use'
+      }
+    },
+    options: [
+      { id: 'java', type: 'check', default: true, labelZh: 'Java / Maven', labelEn: 'Java / Maven' },
+      { id: 'node', type: 'check', default: false, labelZh: 'Node.js', labelEn: 'Node.js' },
+      { id: 'python', type: 'check', default: false, labelZh: 'Python', labelEn: 'Python' },
+      { id: 'go', type: 'check', default: false, labelZh: 'Go', labelEn: 'Go' },
+      { id: 'ide', type: 'check', default: true, labelZh: 'IDE', labelEn: 'IDE' },
+      { id: 'os', type: 'check', default: true, labelZh: '操作系统', labelEn: 'OS files' },
+      { id: 'docker', type: 'check', default: false, labelZh: 'Docker / 本地环境', labelEn: 'Docker / local env' },
+      { id: 'logs', type: 'check', default: true, labelZh: '日志与临时文件', labelEn: 'Logs and temp files' }
+    ],
+    compute({ text, opt, L, I }) {
+      const RULES = {
+        java: ['target/', '*.class', '*.jar', '!.mvn/wrapper/maven-wrapper.jar'],
+        node: ['node_modules/', 'dist/', '.next/', 'npm-debug.log*', 'pnpm-debug.log*'],
+        python: ['__pycache__/', '*.py[cod]', '.venv/', 'venv/', '.pytest_cache/'],
+        go: ['bin/', '*.test', 'vendor/', 'coverage.out'],
+        ide: ['.idea/', '*.iml', '.vscode/', '*.swp'],
+        os: ['.DS_Store', 'Thumbs.db', 'desktop.ini'],
+        docker: ['.env', '.env.*', 'docker-compose.override.yml'],
+        logs: ['*.log', 'logs/', 'tmp/', '.tmp/']
+      };
+      const selected = Object.keys(RULES).filter(k => opt[k]);
+      if (!selected.length && !String(text || '').trim()) return { out: '', stat: L('请至少勾选一项', 'stat.empty'), cls: 'warn' };
+      const rules = selected.reduce((acc, k) => acc.concat(RULES[k]), []);
+      const extra = lines(text);
+      const out = [L('# Generated by TywKit · review before use', 'r.header'), '']
+        .concat(rules).concat(extra.length ? ['', '# custom'].concat(extra) : []).join('\n');
+      return { out, stat: I('已生成 {n} 条规则', 'stat.done', { n: rules.length + extra.length }), cls: 'ok' };
+    }
+  });
+})();

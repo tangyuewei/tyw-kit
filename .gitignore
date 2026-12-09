@@ -31,3 +31,6 @@ pnpm-debug.log*
 *.log
 *.tmp
 *.bak
+
+# WorkBuddy 项目记忆（本地数据，不入库）
+.workbuddy/
