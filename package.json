@@ -1,0 +1,14 @@
+{
+  "name": "tyw-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TywKit 开发依赖（仅测试用；站点本身零构建、零运行时依赖）",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2",
+    "happy-dom": "^21.0.4"
+  }
+}

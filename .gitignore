@@ -14,7 +14,7 @@
 .env.*
 !.env.example
 
-# Node（本项目当前无构建步骤，预留以防将来引入）
+# Node / 测试依赖（站点本身零构建、零运行时依赖；devDependencies 仅供本地测试）
 node_modules/
 npm-debug.log*
 yarn-debug.log*

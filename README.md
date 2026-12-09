@@ -6,7 +6,8 @@
 
 ## 技术栈
 
-纯静态站点：HTML + CSS + 原生 JavaScript，无构建步骤、无依赖。
+纯静态站点：HTML + CSS + 原生 JavaScript，无构建步骤、无运行时依赖。
+测试使用 Vitest + happy-dom（仅 devDependencies，不参与线上部署）。
 
 ## 本地预览
 
@@ -15,6 +16,18 @@ cd tools
 python3 -m http.server 8080
 # 打开 http://localhost:8080
 ```
+
+## 单元测试
+
+```bash
+npm install          # 首次运行；仅安装开发依赖，不影响零构建部署
+npm test             # 运行全部单测（vitest run）
+npm run test:watch   # 开发时监听文件变化
+```
+
+测试在 happy-dom 中按 `index.html` 的顺序加载真实的工具脚本，通过渲染工具 HTML、
+调用 `init()`、点击按钮/触发 input 事件来断言输出，覆盖 Base64/URL/HTML 实体/JWT/哈希、
+文本转换、整数进制、列表转换等纯本地工具。测试不改动任何生产代码，也不需要网络。
 
 ## 部署到 Cloudflare Pages
 

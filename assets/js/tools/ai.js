@@ -10,7 +10,7 @@
     '添加文件': 'Add file', '导入 Compose': 'Import Compose', '导入本地文件（多选）': 'Import local files', '包含目录树': 'Include directory tree', '包含 token 标注': 'Include token notes', '按 .gitignore 习惯跳过 node_modules / dist / .git': 'Skip node_modules / dist / .git', '根目录名': 'Root name', '项目名': 'Project name', '技术栈 / 版本': 'Stack / version', '架构决策（每行一条）': 'Architecture decisions (one per line)', '构建与测试命令（每行一条）': 'Build & test commands', '命名约定（每行一条）': 'Naming conventions', '硬性禁止事项（每行一条）': 'Hard prohibitions', '当前阶段目标': 'Current goal', 'skill 名称（仅 SKILL.md）': 'Skill name (SKILL.md only)', '触发描述（仅 SKILL.md）': 'Trigger description (SKILL.md only)', '允许脚本（仅 SKILL.md）': 'Allow scripts (SKILL.md only)', 'SKILL.md 专属字段（仅 SKILL.md）': 'SKILL.md fields (SKILL.md only)',
     'scope（可选）': 'scope (optional)', '提交类型': 'Commit type', '自动推断': 'Auto infer', 'Review 强度': 'Review strength', '快速': 'Quick', '严格': 'Strict', '安全专项': 'Security', '功能名': 'Feature name', '一句话需求': 'One-line requirement', '目标目录': 'Target directory', '技术栈': 'Stack', 'In Scope（每行一条）': 'In Scope (one per line)', 'Out of Scope（每行一条）': 'Out of Scope (one per line)', '约束 / 非目标（每行一条）': 'Constraints / non-goals', '验收标准（支持 Given/When/Then 原文）': 'Acceptance criteria (Given/When/Then)', '依赖 / 接口（每行一条）': 'Dependencies / interfaces', '源格式': 'Source format', '类型名（用于 TS interface）': 'Type name (TS interface)', 'YAML 子集说明': 'YAML subset', '正则表达式（/pattern/flags 或裸 pattern）': 'Regex (/pattern/flags or bare pattern)', 'Flags': 'Flags', '可选：粘贴待测试文本…': 'Optional: paste test text…',
     '已生成': 'Generated', '已填充': 'Filled', '已清空': 'Cleared', '已载入': 'Loaded', '失败：': 'Failed: ', '原因：': 'Reason: ', '怎么改：': 'Fix: ', '建议': 'Suggest', '约略': 'approx.', '启发式估算，仅用于预算': 'heuristic estimate, budget only', '字符': 'chars', '行': 'lines', '个片段': 'tokens', '未填': 'unfilled', '将原样保留': 'kept as-is', '已截断到': 'truncated at', '尾部': 'trailing', '未计入': 'not counted', '建议拆分': 'consider splitting', '请先': 'please first', '请先估算': 'run estimation first', '请先打包': 'pack first', '待补充': 'to be filled', '并入库': 'and commit', '骨架需人工审校后入库': 'skeleton needs manual review before commit', '请人工确认': 'please confirm manually', '已按角色自动调整输出格式': 'output format auto-adjusted for role', '个角色变量未填，将原样保留': 'role variables unfilled, kept as-is',
-    '已从': 'Imported from', '带入数据 → 请检查': ' → check ', '后点「': ' then click ', '」': '"', '自定义窗口需 > 0 的整数': 'custom window must be a positive integer', '无效': 'invalid', '已按 32K 估算': 'estimated with 32K', '请修正后重新点「估算」': 'fix it and click Estimate again', '读取剪贴板失败': 'clipboard read failed', '浏览器未授权或环境不支持': 'permission denied or unsupported environment', '手动把文本粘贴到左侧输入框': 'paste text into the left input manually', '尚无预算结果': 'no budget result yet', '未执行估算': 'estimation not run', '输出为空': 'output is empty', '尚未生成': 'not generated yet', '没有文件卡片': 'no file cards', '超过打包上限': 'pack limit exceeded', '敏感文件': 'sensitive file', '二进制': 'binary', '忽略目录': 'ignored directory', '已跳过': 'skipped', '仍要添加': 'Add anyway', '可展开明细手动救回': 'expand details to add back', '处标签做转义': 'tags escaped', '请保存为项目根目录': 'save as project root', '推断为': 'inferred as', '依据': 'basis', '如不对请在上方「提交类型」手动选择': 'if wrong, select Commit type above', '按文件拆分 diff': 'split diff by file', '当前 Tab 无内容': 'current tab is empty', '两份产物均为空': 'both artifacts are empty', '验收标准为空': 'acceptance criteria empty', '已生成兜底条目': 'fallback item generated', '填写后重新生成': 'fill then regenerate', '解析失败': 'parse failed', '保留上次输出': 'keep previous output', '不支持': 'unsupported', '请改为普通映射写法': 'use plain mapping syntax', '或改用 JSON 输入': 'or switch to JSON input', 'JSON 解析失败': 'JSON parse failed', '请检查引号与逗号后重试': 'check quotes and commas and retry', '已自动转换': 'auto-converted', '可切换其他按钮': 'try other buttons', '正则编译失败': 'regex compile failed', '不做解释': 'no explanation', '不被 JavaScript 支持': 'unsupported by JavaScript', '修正语法': 'fix syntax', 'PCRE 写法需改为 JS 等价写法': 'rewrite PCRE as JS equivalent', '重试': 'retry', '正则为空': 'regex is empty', '没有可解析的 pattern': 'no parsable pattern', '在上方输入框填写': 'enter in the input above', '修正正则后点「解释」': 'fix regex then click Explain', '尚无解释文本': 'no explanation yet', '尚未成功解释正则': 'regex not explained yet', '打开即可': 'ready on open', '请核对后生成': 'check then generate', '请检查': 'check', '可留空': 'can be empty', '默认': 'Default', '未命名项目': 'Untitled project', '待验证': 'to verify'
+    '已从': 'Imported from', '其他工具': 'another tool', '带入数据 → 请检查': ' → check ', 'diff 与提交类型': 'diff and Commit type', '后点「': ' then click ', '」': '"', '自定义窗口需 > 0 的整数': 'custom window must be a positive integer', '无效': 'invalid', '已按 32K 估算': 'estimated with 32K', '请修正后重新点「估算」': 'fix it and click Estimate again', '读取剪贴板失败': 'clipboard read failed', '浏览器未授权或环境不支持': 'permission denied or unsupported environment', '手动把文本粘贴到左侧输入框': 'paste text into the left input manually', '尚无预算结果': 'no budget result yet', '未执行估算': 'estimation not run', '输出为空': 'output is empty', '尚未生成': 'not generated yet', '没有文件卡片': 'no file cards', '超过打包上限': 'pack limit exceeded', '敏感文件': 'sensitive file', '二进制': 'binary', '忽略目录': 'ignored directory', '已跳过': 'skipped', '仍要添加': 'Add anyway', '可展开明细手动救回': 'expand details to add back', '处标签做转义': 'tags escaped', '请保存为项目根目录': 'save as project root', '推断为': 'inferred as', '依据': 'basis', '如不对请在上方「提交类型」手动选择': 'if wrong, select Commit type above', '按文件拆分 diff': 'split diff by file', '当前 Tab 无内容': 'current tab is empty', '两份产物均为空': 'both artifacts are empty', '验收标准为空': 'acceptance criteria empty', '已生成兜底条目': 'fallback item generated', '填写后重新生成': 'fill then regenerate', '解析失败': 'parse failed', '保留上次输出': 'keep previous output', '不支持': 'unsupported', '请改为普通映射写法': 'use plain mapping syntax', '或改用 JSON 输入': 'or switch to JSON input', 'JSON 解析失败': 'JSON parse failed', '请检查引号与逗号后重试': 'check quotes and commas and retry', '已自动转换': 'auto-converted', '可切换其他按钮': 'try other buttons', '正则编译失败': 'regex compile failed', '不做解释': 'no explanation', '不被 JavaScript 支持': 'unsupported by JavaScript', '修正语法': 'fix syntax', 'PCRE 写法需改为 JS 等价写法': 'rewrite PCRE as JS equivalent', '重试': 'retry', '正则为空': 'regex is empty', '没有可解析的 pattern': 'no parsable pattern', '在上方输入框填写': 'enter in the input above', '修正正则后点「解释」': 'fix regex then click Explain', '尚无解释文本': 'no explanation yet', '尚未成功解释正则': 'regex not explained yet', '打开即可': 'ready on open', '请核对后生成': 'check then generate', '请检查': 'check', '可留空': 'can be empty', '默认': 'Default', '未命名项目': 'Untitled project', '待验证': 'to verify'
   };
   Object.assign(ZH_EN, {
     '。': '. ', '（': '(', '）': ')', '，': ', ', '：': ': ', '；': '; ', '「': '"', '」': '"', '…': '...', '·': '·',
@@ -52,7 +52,7 @@
     '复制失败：输出为空；原因：尚未生成骨架；怎么改：点「生成 ': 'Copy failed: output is empty; reason: skeleton not generated; fix: click Generate ',
     '下载失败：输出为空；原因：尚未生成骨架；怎么改：先点「生成 ': 'Download failed: output is empty; reason: skeleton not generated; fix: click Generate ',
     '」后再复制': '" then copy', '骨架': 'skeleton', '先点': 'click first',
-    '转换完成': 'Conversion complete', '新增行含': 'added lines contain', '行含': 'lines contain',
+    '转换完成': 'Conversion complete', 'YAML → JSON 完成': 'YAML → JSON completed', '已格式化': 'Formatted', '已打包': 'Packed', '新增行含': 'added lines contain', '行含': 'lines contain',
     '剩余可用': 'available', '窗口约': 'window ≈', '区间': 'Range', '窗口': 'window', '占': 'of',
     '新增': 'added', '含': 'contains',
     ' · 超过 100 行，建议精简，过长会稀释上下文': ' · over 100 lines, consider trimming; length dilutes context',
@@ -82,6 +82,31 @@
     'accessibility-auditor': 'Accessibility Auditor', 'technical-interviewer': 'Technical Interviewer',
     'prompt-engineer': 'Prompt Engineer', 'javascript-console': 'JavaScript Console', 'code-translator': 'Code Translator'
   };
+  // 角色变量 key/default 是 prompt 数据；英文模式仅给 UI 标签/占位符显示英文别名
+  const VAR_LABEL_EN = {
+    '技术栈': 'Stack', '关注点': 'Focus', '语言': 'Language', '线索': 'First clue', '兼容范围': 'Compatibility',
+    '数据库': 'Database', '前端栈': 'Frontend stack', '后端栈': 'Backend stack', '规模': 'Scale', '假设': 'Assumption',
+    '需求': 'Requirement', '项目类型': 'Project type', '工具': 'Tooling', '命令': 'Command', '任务': 'Task',
+    '发行版': 'Distro', '环境': 'Environment', '平台': 'Platform', '变更': 'Change', '框架': 'Framework',
+    '类型': 'Type', '重点': 'Focus area', '主题': 'Topic', '岗位': 'Role', '模型': 'Model', '源语言': 'Source language',
+    '目标语言': 'Target language'
+  };
+  const VAR_DEFAULT_EN = {
+    'Java 17 / Spring Boot 3': 'Java 17 / Spring Boot 3', '边界条件、异常路径、并发安全': 'Boundary conditions, error paths, concurrency safety',
+    '中文': 'Chinese', '生产环境偶发超时': 'intermittent production timeout', 'React 18 + TypeScript + Vite': 'React 18 + TypeScript + Vite',
+    '最近两个大版本': 'latest two major versions', 'Java 17': 'Java 17', 'MySQL 8': 'MySQL 8',
+    'React + TypeScript': 'React + TypeScript', 'Go / Java': 'Go / Java', '日活 10 万': '100k DAU', '99.9%': '99.9%',
+    'PostgreSQL 16': 'PostgreSQL 16', '常见业务表命名': 'common business table names', '邮箱地址': 'email address',
+    'JavaScript': 'JavaScript', 'Spring Boot 服务': 'Spring Boot service', 'GitHub Actions + Docker': 'GitHub Actions + Docker',
+    'pwd': 'pwd', '批量清理 7 天前的日志': 'batch-clean logs older than 7 days', 'Ubuntu 22.04 / CentOS 7': 'Ubuntu 22.04 / CentOS 7',
+    '单机 Docker Compose': 'single-host Docker Compose', 'GitHub': 'GitHub', '见输入区': 'see input',
+    'JUnit 5 + Mockito': 'JUnit 5 + Mockito', '功能 + 边界 + 兼容': 'functional + boundary + compatibility',
+    '注入、越权、敏感信息泄露': 'injection, broken access control, sensitive data exposure', '订单查询接口': 'order query API',
+    '前端工程师': 'Frontend Engineer', '通用大语言模型': 'general-purpose LLM', 'console.log("Hello World")': 'console.log("Hello World")',
+    'Java': 'Java', 'Go': 'Go'
+  };
+  const varDisplayKey = key => (T.i18n && T.i18n.lang === 'en' && VAR_LABEL_EN[key]) ? VAR_LABEL_EN[key] : key;
+  const varDisplayDefault = def => (T.i18n && T.i18n.lang === 'en' && VAR_DEFAULT_EN[def]) ? VAR_DEFAULT_EN[def] : def;
   const ZH_KEYS = Object.keys(ZH_EN).sort((a, b) => b.length - a.length);
   // 动态状态行含数字与变量，用短语级回退；静态界面文案只做整句精确匹配，避免「配置Generate器」这类混合词
   const localizeStat = s => {
@@ -182,6 +207,8 @@
     }
     return translate(zh);
   };
+  // 运行时生成的解释文本：同时给出中英文案，避免中文经短语替换后残留
+  const bi = (zh, en) => (T.i18n && T.i18n.lang === 'en') ? en : zh;
   const I18N_ENTRIES = [
     ['tool.prompt-forge.name', 'Prompt 构造器', 'Prompt Forge'],
     ['tool.prompt-forge.desc', '需求 → 七段式 Prompt，23 角色 × 18 场景模板', 'Requirement → 7-section prompt, 23 roles × 18 scenarios'],
@@ -232,7 +259,16 @@
     ['tool.spec-scaffold.outPlaceholder', '生成的 spec / plan / tasks 显示在这里…', 'Generated spec / plan / tasks appear here…'],
     ['tool.schema-convert.outPlaceholder', '转换结果…', 'Conversion result…'],
     ['tool.context-packer.copyLabel', '复制上下文', 'Copy context'], ['tool.context-packer.copyTitle', '复制打包结果', 'Copy packed result'],
-    ['tool.context-packer.outputLabel', 'OUTPUT · 打包结果', 'OUTPUT · Packed result']
+    ['tool.context-packer.outputLabel', 'OUTPUT · 打包结果', 'OUTPUT · Packed result'],
+    ['tool.prompt-forge.defaultOption', '（默认）资深 Java 全栈工程师', '(Default) Senior Java Fullstack Engineer'],
+    ['tool.prompt-forge.varPlaceholder', '留空则保留 ${', 'Leave empty to keep ${'],
+    ['tool.prompt-forge.varTitle', '角色变量 ', 'Role variable '], ['tool.prompt-forge.varTitleSuffix', '；留空将原样保留占位符', '; empty values keep the placeholder as-is'],
+    ['tool.prompt-forge.varMissing', '个角色变量未填，将原样保留', 'role variables unfilled, kept as-is'],
+    ['tool.prompt-forge.miniStat', '当前约 {n} token / 32K 窗口剩余 ≈ {left} · 启发式估算，仅用于预算', 'Current ≈ {n} tokens / 32K window remaining ≈ {left} · heuristic estimate, budget only'],
+    ['tool.token-budget.colChars', '字符数', 'Characters'], ['tool.token-budget.colLines', '行数', 'Lines'], ['tool.token-budget.colCjk', '汉字数', 'CJK characters'], ['tool.token-budget.colWords', '英文词数', 'ASCII words'],
+    ['tool.token-budget.colCjkTokens', 'CJK（中日韩）token ≈', 'CJK tokens ≈'], ['tool.token-budget.colAsciiTokens', '英文/数字 token ≈', 'ASCII/digit tokens ≈'],
+    ['tool.token-budget.colEmojiTokens', 'emoji token ≈', 'emoji tokens ≈'], ['tool.token-budget.colSpaceTokens', '空白 token ≈', 'whitespace tokens ≈'], ['tool.token-budget.colTotal', '合计 ≈', 'Total ≈'],
+    ['tool.context-packer.namePlaceholder', '文件路径，例如 src/Main.java', 'File path, e.g. src/Main.java'], ['tool.context-packer.contentPlaceholder', '文件内容（纯文本）', 'File content (plain text)']
   ];
   const ZH_DICT = {}, EN_DICT = {};
   I18N_ENTRIES.forEach(row => { ZH_DICT[row[0]] = row[1]; EN_DICT[row[0]] = row[2]; EXACT_EN[row[1]] = row[2]; });
@@ -284,11 +320,11 @@
   const nextHint = text => '<p class="hint next-step">' + t('tool.ai.next', '下一步：') + translate(text) + '</p>';
   const handoffNote = (root, h, check, action) => {
     if (!h) return;
-    setStat(root, '已从 ' + (h.from || '其他工具') + ' 带入数据 → 请检查' + (check || '输入') + '后点「' + (action || '生成') + '」', 'info');
+    setStat(root, translate('已从 ' + (h.from || '其他工具') + ' 带入数据 → 请检查' + (check || '输入') + '后点「' + (action || '生成') + '」'), 'info');
     const s = q(root, '#st');
     if (!s) return;
     const back = U.dom('button', 'mini link', t('tool.ai.backToSource', '返回来源'));
-    back.type = 'button'; back.title = '返回来源工具'; back.setAttribute('aria-label', '返回来源工具');
+    back.type = 'button'; back.title = translate('返回来源工具'); back.setAttribute('aria-label', translate('返回来源工具'));
     back.onclick = () => { if (h.from) location.hash = '#/' + h.from; };
     s.appendChild(document.createTextNode(' '));
     s.appendChild(back);
@@ -444,7 +480,7 @@
       html: '<div class="row"><div class="field" style="flex:1;min-width:150px"><label>场景模板</label><select class="sel" id="scene">' +
         opts(SCENES.map(s => sceneArr(s).slice(0, 2)), 'review') + '</select></div>' +
         '<div class="field" style="flex:1;min-width:170px"><label>角色模板（23 个）</label><select class="sel" id="roleKey" title="选择专业视角；下方角色输入框仍可手改，手改优先">' +
-        opts([['', '（默认）资深 Java 全栈工程师']].concat(ROLES.map(r => [r.key, r.name])), '') + '</select></div>' +
+        opts([['', t('tool.prompt-forge.defaultOption', '（默认）资深 Java 全栈工程师')]].concat(ROLES.map(r => [r.key, r.name])), '') + '</select></div>' +
         '<div class="field" style="flex:1.4;min-width:200px"><label>角色（可手动修改）</label><input class="inp" id="role" value="' + DEFAULT_ROLE + '"></div>' +
         '<div class="field"><label>语言</label><select class="sel" id="lang"><option value="zh">中文</option><option value="en">English</option><option value="bi">双语</option></select></div></div>' +
         '<div id="roleVars" class="row" hidden></div>' +
@@ -463,7 +499,7 @@
         U.area('out', '生成的 Prompt 显示在这里…') + '<p class="hint" style="margin-top:10px">' + t('tool.prompt-forge.fenceHint', '七段结构 · 用户文本含围栏时自动升级外层围栏') + '</p>' +
         '<div id="miniToken" style="margin-top:12px"><div class="bar-token" id="miniBar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="token 占用率，启发式估算">' +
         '<i class="seg used" style="--w:0%"></i><i class="seg reserved" style="--w:0%"></i><i class="seg free" style="--w:100%"></i></div>' +
-        '<p class="hint" id="miniStat" style="margin:8px 0">当前约 0 token / 32K 窗口剩余 ≈ 0 · 启发式估算，仅用于预算</p>' +
+        '<p class="hint" id="miniStat" style="margin:8px 0">' + t('tool.prompt-forge.miniStat', '当前约 {n} token / 32K 窗口剩余 ≈ {left} · 启发式估算，仅用于预算').replace('{n}', '0').replace('{left}', '0') + '</p>' +
         '<button class="mini" data-a="toToken" title="用 Token 预算器检查约略 token" aria-label="用 Token 预算器检查">用 Token 预算器检查 →</button></div>' +
         nextHint('用 Token 预算器检查预算，或用 handoff 把结果带入 Diff 交接生成器继续细化。') + '</div></section></div>' +
         '<div class="stat" id="st">等待输入</div>'
@@ -490,12 +526,13 @@
         f.roleVars.hidden = currentVars.length === 0;
         currentVars.forEach(v => {
           const wrap = U.dom('div', 'field');
+          const showKey = varDisplayKey(v.key), showDef = varDisplayDefault(v.def);
           wrap.style.flex = '1'; wrap.style.minWidth = '150px';
-          wrap.appendChild(U.dom('label', '', localizeStat(v.key + (v.def ? '（默认：' + v.def + '）' : ''))));
+          wrap.appendChild(U.dom('label', '', showKey + (v.def ? bi('（默认：', ' (Default: ') + showDef + bi('）', ')') : '')));
           const inp = U.dom('input', 'inp');
           inp.type = 'text'; inp.dataset.var = v.key; inp.value = varValues[v.key] || '';
-          inp.placeholder = '留空则保留 ${' + v.key + (v.def ? ':' + v.def : '') + '}';
-          inp.title = '角色变量 ' + v.key + '；留空将原样保留占位符';
+          inp.placeholder = t('tool.prompt-forge.varPlaceholder', '留空则保留 ${') + showKey + (v.def ? ':' + showDef : '') + '}';
+          inp.title = t('tool.prompt-forge.varTitle', '角色变量 ') + showKey + t('tool.prompt-forge.varTitleSuffix', '；留空将原样保留占位符');
           inp.oninput = () => {
             varValues[v.key] = inp.value;
             const n = missingVars();
@@ -518,7 +555,7 @@
         const rec = ROLES.filter(r => (ROLE_SCENE_RECOMMEND[r.key] || [])[0] === f.scene.value);
         const keys = [''].concat(rec.map(r => r.key))
           .concat(ROLES.map(r => r.key).filter(k => rec.every(r => r.key !== k)));
-        f.roleKey.innerHTML = opts(keys.map(k => [k, k === '' ? '（默认）' + DEFAULT_ROLE : roleByKey(k).name]), current);
+        f.roleKey.innerHTML = opts(keys.map(k => [k, k === '' ? t('tool.prompt-forge.defaultOption', '（默认）资深 Java 全栈工程师') : roleByKey(k).name]), current);
         f.roleKey.value = current;
       };
       const resetFmt = () => {
@@ -528,19 +565,19 @@
       const lockFmt = (text, hint) => {
         f.fmt.value = 'custom'; f.fmtCustom.value = text;
         Array.from(f.fmt.options).forEach(o => { o.disabled = o.value !== 'custom'; });
-        f.fmtHint.textContent = localizeStat(hint); f.fmtHint.hidden = false;
+        f.fmtHint.textContent = hint; f.fmtHint.hidden = false;
       };
       const syncFormat = () => {
         resetFmt();
         const role = roleByKey(f.roleKey.value);
         let warn = false;
         if (role && TERMINAL_ROLES.has(role.key)) {
-          lockFmt('仅输出一个代码块，不要解释', '该角色要求纯输出：输出格式已锁定为「自定义」，其他选项已禁用。');
+          lockFmt(bi('仅输出一个代码块，不要解释', 'Output exactly one code block; no explanation.'), bi('该角色要求纯输出：输出格式已锁定为「自定义」，其他选项已禁用。', 'This role requires pure output: format is locked to Custom and other options are disabled.'));
           if (['custom', 'shell-command'].indexOf(f.scene.value) < 0) {
-            f.fmtHint.textContent += localizeStat(' 当前场景与终端角色不兼容，已自动降级为纯输出，仍可生成。'); warn = true;
+            f.fmtHint.textContent += bi(' 当前场景与终端角色不兼容，已自动降级为纯输出，仍可生成。', ' Current scenario is incompatible with the terminal role; automatically degraded to pure output, still generatable.'); warn = true;
           }
         } else if (role && role.key === 'commit-generator' && f.scene.value === 'commit-message') {
-          lockFmt('仅一行 commit message，无代码块、无解释。', 'Commit 消息生成器 + Commit 消息场景：输出要求锁定为「仅一行消息」。');
+          lockFmt(bi('仅一行 commit message，无代码块、无解释。', 'One-line commit message only; no code block, no explanation.'), bi('Commit 消息生成器 + Commit 消息场景：输出要求锁定为「仅一行消息」。', 'Commit Message Generator + Commit Message scenario: output requirement locked to one line.'));
         } else if (role && ROLE_SCENE_RECOMMEND[role.key] && ROLE_SCENE_RECOMMEND[role.key].indexOf(f.scene.value) < 0) {
           f.fmtHint.textContent = t('tool.prompt-forge.incompatible', '角色与该场景未预设推荐组合，已按通用七段结构生成（不阻断）。');
           f.fmtHint.hidden = false; warn = true;
@@ -624,7 +661,7 @@
         f.miniBar.setAttribute('aria-valuenow', String(Math.min(100, Math.round(e.total / 32768 * 100))));
         qa(f.miniBar, '.seg').forEach((s, i) => { s.style.width = miniWidths[i]; s.style.setProperty('--w', miniWidths[i]); });
         const missing = missingVars();
-        f.miniStat.textContent = localizeStat('当前约 ' + e.total + ' token / 32K 窗口剩余 ≈ ' + left + ' · 启发式估算，仅用于预算' + (missing ? ' · ' + missing + ' 个角色变量未填，将原样保留' : ''));
+        f.miniStat.textContent = t('tool.prompt-forge.miniStat', '当前约 {n} token / 32K 窗口剩余 ≈ {left} · 启发式估算，仅用于预算').replace('{n}', e.total).replace('{left}', left) + (missing ? ' · ' + missing + ' ' + t('tool.prompt-forge.varMissing', '个角色变量未填，将原样保留') : '');
         setStat(root, '已生成 · ' + n + ' 字符 · 约略 ' + e.total + ' token（启发式估算，仅用于预算）' +
           (missing ? ' · ' + missing + ' 个角色变量未填，将原样保留' : '') +
           (fmtWarn ? ' · 已按角色自动调整输出格式' : '') +
@@ -643,7 +680,7 @@
         else if (a === 'est') {
           const e = estimate(f.out.value || f.goal.value, 'natural');
           const left = Math.max(0, 32768 - e.total);
-          f.miniStat.textContent = localizeStat('当前约 ' + e.total + ' token / 32K 窗口剩余 ≈ ' + left + ' · 启发式估算，仅用于预算');
+          f.miniStat.textContent = t('tool.prompt-forge.miniStat', '当前约 {n} token / 32K 窗口剩余 ≈ {left} · 启发式估算，仅用于预算').replace('{n}', e.total).replace('{left}', left);
           setStat(root, '约略 ' + e.total + ' token（区间 ' + e.low + '–' + e.high + '）· 启发式估算，仅用于预算', 'info');
         }
         else if (a === 'copy' || a === 'copyOut') U.copy(f.out.value);
@@ -749,10 +786,10 @@
         requestAnimationFrame(() => requestAnimationFrame(() => segs.forEach((s, i) => { s.style.width = widths[i]; })));
         detail.replaceChildren();
         detail.appendChild(U.table([t('tool.token-budget.colItem', '项目'), t('tool.token-budget.colValue', '数值')], [
-          ['字符数', String(e.chars)], ['行数', String(e.lines)], ['汉字数', String(e.cjk)],
-          ['英文词数', String(e.words)], ['CJK（中日韩）token ≈', e.detail.cjk.toFixed(1)],
-          ['英文/数字 token ≈', e.detail.ascii.toFixed(1)], ['emoji token ≈', e.detail.emoji.toFixed(1)],
-          ['空白 token ≈', e.detail.space.toFixed(1)], ['合计 ≈', String(e.total)]
+          [t('tool.token-budget.colChars', '字符数'), String(e.chars)], [t('tool.token-budget.colLines', '行数'), String(e.lines)], [t('tool.token-budget.colCjk', '汉字数'), String(e.cjk)],
+          [t('tool.token-budget.colWords', '英文词数'), String(e.words)], [t('tool.token-budget.colCjkTokens', 'CJK（中日韩）token ≈'), e.detail.cjk.toFixed(1)],
+          [t('tool.token-budget.colAsciiTokens', '英文/数字 token ≈'), e.detail.ascii.toFixed(1)], [t('tool.token-budget.colEmojiTokens', 'emoji token ≈'), e.detail.emoji.toFixed(1)],
+          [t('tool.token-budget.colSpaceTokens', '空白 token ≈'), e.detail.space.toFixed(1)], [t('tool.token-budget.colTotal', '合计 ≈'), String(e.total)]
         ]));
         const left = Math.max(0, size - e.total - rsv);
         lastSummary = '约略 ' + e.total + ' token · 区间 ' + e.low + '~' + e.high + ' · 窗口 ' + size + ' · 剩余可用 ≈ ' + left + ' token · 启发式估算，仅用于预算';
@@ -776,7 +813,7 @@
           else setStat(root, '复制失败：尚无预算结果；原因：未执行估算；怎么改：先点「估算」再复制', 'warn');
         }
         else if (a === 'clear') {
-          inp.value = ''; num.dataset.count = '0'; num.textContent = '0'; range.textContent = '区间 —';
+          inp.value = ''; num.dataset.count = '0'; num.textContent = '0'; range.textContent = localizeStat('区间 —');
           detail.replaceChildren(); segs.forEach(s => s.style.width = '0');
           lastSummary = ''; clipped = false; lost = 0; rawLen = 0; setStat(root, '已清空');
         }
@@ -876,7 +913,7 @@
         const top = U.dom('div', 'row');
         top.style.margin = '0 0 8px';
         const nameInput = U.dom('input', 'inp');
-        nameInput.type = 'text'; nameInput.value = name || ''; nameInput.placeholder = '文件路径，例如 src/Main.java';
+        nameInput.type = 'text'; nameInput.value = name || ''; nameInput.placeholder = t('tool.context-packer.namePlaceholder', '文件路径，例如 src/Main.java');
         nameInput.style.flex = '1';
         const del = U.dom('button', 'mini danger', t('tool.ai.delete', '删除'));
         del.type = 'button';
@@ -884,7 +921,7 @@
         top.appendChild(nameInput); top.appendChild(del);
         const ta = U.dom('textarea', 'ta');
         ta.style.minHeight = '100px'; ta.value = content || ''; ta.spellcheck = false;
-        ta.placeholder = '文件内容（纯文本）';
+        ta.placeholder = t('tool.context-packer.contentPlaceholder', '文件内容（纯文本）');
         card.appendChild(top); card.appendChild(ta);
         list.appendChild(card); syncCount();
       };
@@ -1318,7 +1355,7 @@
           '\n- [ ] [P20] 人工审校三件套并入库';
         render();
         setStat(root, '已生成三件套 · 目标目录 ' + f.dir.value.trim() +
-          (emptyAcc ? ' · 验收标准为空，已生成兜底条目（⚠️ 待补充）；请按 Given 存在… / When 请求… / Then 返回… 填写后重新生成' : ''), emptyAcc ? 'warn' : 'ok');
+          (emptyAcc ? bi(' · 验收标准为空，已生成兜底条目（⚠️ 待补充）；请按 Given 存在… / When 请求… / Then 返回… 填写后重新生成', ' · acceptance criteria empty, fallback item generated (⚠️ to be filled); follow Given … / When … / Then … to fill and regenerate') : ''), emptyAcc ? 'warn' : 'ok');
       };
       const render = () => {
         f.out.value = docs[tab];
@@ -1369,19 +1406,19 @@
       const ln = idx + 1;
       try {
         if (/^\s*$/.test(line)) return;
-        if (/^\s*\t/.test(line)) throw new Error('不支持 Tab 缩进');
+        if (/^\s*\t/.test(line)) throw new Error(bi('不支持 Tab 缩进', 'Tab indentation is not supported'));
         const t = line.trim();
-        if (t === '---' || t === '...') { docs++; if (docs > 1) throw new Error('不支持多文档'); return; }
-        if (docs > 0) throw new Error('不支持多文档');
+        if (t === '---' || t === '...') { docs++; if (docs > 1) throw new Error(bi('不支持多文档', 'Multi-document YAML is not supported')); return; }
+        if (docs > 0) throw new Error(bi('不支持多文档', 'Multi-document YAML is not supported'));
         if (/^\s*#/.test(line)) return;
-        if (/(^|\s)[&*][A-Za-z_][\w-]*/.test(line)) throw new Error('不支持锚点 / 别名');
-        if (/^\s*\?\s/.test(line)) throw new Error('不支持复杂 key');
-        if (/:\s*[|>][+\-]?\s*(#.*)?$/.test(line)) throw new Error('不支持块标量');
+        if (/(^|\s)[&*][A-Za-z_][\w-]*/.test(line)) throw new Error(bi('不支持锚点 / 别名', 'Anchors / aliases are not supported'));
+        if (/^\s*\?\s/.test(line)) throw new Error(bi('不支持复杂 key', 'Complex keys are not supported'));
+        if (/:\s*[|>][+\-]?\s*(#.*)?$/.test(line)) throw new Error(bi('不支持块标量', 'Block scalars are not supported'));
         const clean = stripYamlComment(line);
         if (!clean.trim()) return;
         items.push({ indent: clean.length - clean.replace(/^\s*/, '').length, text: clean.trim(), line: ln });
       } catch (e) {
-        throw new Error('第 ' + ln + ' 行：' + e.message.replace(/^第\s*\d+\s*行[：:]\s*/, ''));
+        throw new Error(bi('第 ', 'Line ') + ln + bi(' 行：', ': ') + e.message.replace(/^第\s*\d+\s*行[：:]\s*/, ''));
       }
     });
     if (!items.length) return {};
@@ -1394,7 +1431,7 @@
       if (/^(null|~)$/i.test(s)) return null;
       if (/^(true|false)$/i.test(s)) return /^true$/i.test(s);
       if (/^-?\d+(\.\d+)?$/.test(s)) return Number(s);
-      if (/^[\[{]/.test(s)) throw new Error('不支持流式集合写法');
+      if (/^[\[{]/.test(s)) throw new Error(bi('不支持流式集合写法', 'Flow-style collections are not supported'));
       return s;
     };
     const block = indent => {
@@ -1407,10 +1444,10 @@
         const it = items[pos];
         if (/^-\s|^-$/.test(it.text)) break;
         const m = it.text.match(/^([^:]+):(?:\s+([\s\S]*))?$/);
-        if (!m) throw new Error('无法解析的映射行：' + it.text);
+        if (!m) throw new Error(bi('无法解析的映射行：', 'Unparseable mapping line: ') + it.text);
         let key = m[1].trim();
         if (/^["']/.test(key)) key = scalar(key);
-        else if (/[\[\]{}:]/.test(key)) throw new Error('不支持复杂 key');
+        else if (/[\[\]{}:]/.test(key)) throw new Error(bi('不支持复杂 key', 'Complex keys are not supported'));
         const rest = m[2] != null ? m[2].trim() : '';
         pos++;
         if (!rest) o[String(key)] = pos < items.length && items[pos].indent > indent ? block(items[pos].indent) : null;
@@ -1604,11 +1641,11 @@
         if (a === 'yaml' || a === 'ts' || a === 'schema' || a === 'fromYaml' || a === 'format') run(a);
         else if (a === 'copy' || a === 'copyOut') {
           if (out.value) U.copy(out.value);
-          else setStat(root, '复制失败：输出为空；原因：尚未成功转换；怎么改：修正输入后点「JSON → YAML」', 'warn');
+          else setStat(root, bi('复制失败：输出为空；原因：尚未成功转换；怎么改：修正输入后点「JSON → YAML」', 'Copy failed: output is empty; reason: no conversion yet; fix: fix the input and click JSON → YAML'), 'warn');
         }
         else if (a === 'compose') {
-          if (!out.value) { setStat(root, '导入失败：输出为空；原因：尚未生成 YAML；怎么改：先点「JSON → YAML」再导入', 'warn'); return; }
-          if (lastKind !== 'yaml') { setStat(root, '导入失败：当前输出不是 YAML；原因：最近一次转换为 ' + lastKind + '；怎么改：先点「JSON → YAML」再导入', 'warn'); return; }
+          if (!out.value) { setStat(root, bi('导入失败：输出为空；原因：尚未生成 YAML；怎么改：先点「JSON → YAML」再导入', 'Import failed: output is empty; reason: no YAML generated yet; fix: click JSON → YAML first, then import'), 'warn'); return; }
+          if (lastKind !== 'yaml') { setStat(root, bi('导入失败：当前输出不是 YAML；原因：最近一次转换为 ', 'Import failed: current output is not YAML; reason: last conversion was ') + lastKind + bi('；怎么改：先点「JSON → YAML」再导入', '; fix: click JSON to YAML first, then import'), 'warn'); return; }
           T.handoff('schema-convert', 'docker-compose-gen', { yaml: out.value });
         }
         else if (a === 'clear') { inp.value = ''; out.value = ''; setStat(root, '已清空'); }
@@ -1633,103 +1670,124 @@
 
   /* =============================== A8 =============================== */
   const FLAG_INFO = {
-    g: '全局匹配：查找所有匹配而不是第一个',
-    i: '忽略大小写',
-    m: '多行模式：^ 与 $ 匹配每行首尾',
-    s: 'dotAll：. 可以匹配换行符',
-    u: 'Unicode 模式：支持 \p{...} 与码点转义',
-    y: '粘滞匹配：只从 lastIndex 位置开始'
+    g: bi('全局匹配：查找所有匹配而不是第一个', 'Global: find all matches instead of the first'),
+    i: bi('忽略大小写', 'Case-insensitive'),
+    m: bi('多行模式：^ 与 $ 匹配每行首尾', 'Multiline: ^ and $ match line boundaries'),
+    s: bi('dotAll：. 可以匹配换行符', 'dotAll: . also matches newlines'),
+    u: bi('Unicode 模式：支持 \p{...} 与码点转义', 'Unicode mode: supports \p{...} and code point escapes'),
+    y: bi('粘滞匹配：只从 lastIndex 位置开始', 'Sticky: match only from lastIndex')
+  };
+  const LEX_TYPE_EN = {
+    '字符类': 'Character class', '锚点': 'Anchor', '转义字符': 'Escape', '字符编码': 'Character code',
+    'Unicode 属性': 'Unicode property', 'JS 不支持': 'Unsupported in JS', '反向引用': 'Backreference',
+    '转义字面量': 'Escaped literal', '未知': 'Unknown', '分组': 'Group', '非捕获分组': 'Non-capturing group',
+    '前瞻': 'Lookahead', '负前瞻': 'Negative lookahead', '后顾': 'Lookbehind', '负后顾': 'Negative lookbehind',
+    '命名捕获分组': 'Named capture group', '通配符': 'Wildcard', '分支': 'Branch', '量词': 'Quantifier', '字面量': 'Literal'
   };
   function lexPattern(p, flags) {
     const out = [];
-    const push = (raw, type, meaning) => out.push([raw, type, meaning]);
+    const push = (raw, type, meaning) => out.push([raw, bi(type, LEX_TYPE_EN[type] || type), meaning]);
     let i = 0;
     while (i < p.length) {
       const c = p[i];
       if (c === '\\') {
         const n = p[i + 1];
-        if (n === 'd') { push('\\d', '字符类', '匹配 1 位数字（0-9）'); i += 2; }
-        else if (n === 'D') { push('\\D', '字符类', '匹配 1 位非数字字符'); i += 2; }
-        else if (n === 'w') { push('\\w', '字符类', '匹配 1 位字母、数字或下划线'); i += 2; }
-        else if (n === 'W') { push('\\W', '字符类', '匹配 1 位非单词字符'); i += 2; }
-        else if (n === 's') { push('\\s', '字符类', '匹配 1 位空白字符（空格 / 制表 / 换行）'); i += 2; }
-        else if (n === 'S') { push('\\S', '字符类', '匹配 1 位非空白字符'); i += 2; }
-        else if (n === 'b') { push('\\b', '锚点', '匹配单词边界，不消耗字符'); i += 2; }
-        else if (n === 'B') { push('\\B', '锚点', '匹配非单词边界，不消耗字符'); i += 2; }
+        if (n === 'd') { push('\\d', '字符类', bi('匹配 1 位数字（0-9）', 'Match one digit (0-9)')); i += 2; }
+        else if (n === 'D') { push('\\D', '字符类', bi('匹配 1 位非数字字符', 'Match one non-digit character')); i += 2; }
+        else if (n === 'w') { push('\\w', '字符类', bi('匹配 1 位字母、数字或下划线', 'Match one letter, digit or underscore')); i += 2; }
+        else if (n === 'W') { push('\\W', '字符类', bi('匹配 1 位非单词字符', 'Match one non-word character')); i += 2; }
+        else if (n === 's') { push('\\s', '字符类', bi('匹配 1 位空白字符（空格 / 制表 / 换行）', 'Match one whitespace character (space / tab / newline)')); i += 2; }
+        else if (n === 'S') { push('\\S', '字符类', bi('匹配 1 位非空白字符', 'Match one non-whitespace character')); i += 2; }
+        else if (n === 'b') { push('\\b', '锚点', bi('匹配单词边界，不消耗字符', 'Match a word boundary without consuming characters')); i += 2; }
+        else if (n === 'B') { push('\\B', '锚点', bi('匹配非单词边界，不消耗字符', 'Match a non-word boundary without consuming characters')); i += 2; }
         else if (n === 'n' || n === 't' || n === 'r' || n === 'f' || n === 'v' || n === '0') {
-          const map = { n: '换行符', t: '制表符', r: '回车符', f: '换页符', v: '垂直制表符', '0': '空字符' };
-          push('\\' + n, '转义字符', '匹配' + map[n]); i += 2;
+          const map = { n: ['换行符', 'newline'], t: ['制表符', 'tab'], r: ['回车符', 'carriage return'], f: ['换页符', 'form feed'], v: ['垂直制表符', 'vertical tab'], '0': ['空字符', 'NUL'] };
+          push('\\' + n, '转义字符', bi('匹配' + map[n][0], 'Match ' + map[n][1])); i += 2;
         }
-        else if (n === 'x' && /^[0-9a-fA-F]{2}$/.test(p.slice(i + 2, i + 4))) { push(p.slice(i, i + 4), '字符编码', '匹配十六进制码位 ' + p.slice(i + 2, i + 4)); i += 4; }
-        else if (n === 'u' && /^[0-9a-fA-F]{4}$/.test(p.slice(i + 2, i + 6))) { push(p.slice(i, i + 6), '字符编码', '匹配 Unicode 码位 U+' + p.slice(i + 2, i + 6)); i += 6; }
+        else if (n === 'x' && /^[0-9a-fA-F]{2}$/.test(p.slice(i + 2, i + 4))) {
+          const hex = p.slice(i + 2, i + 4);
+          push(p.slice(i, i + 4), '字符编码', bi('匹配十六进制码位 ' + hex, 'Match hex code point ' + hex)); i += 4;
+        }
+        else if (n === 'u' && /^[0-9a-fA-F]{4}$/.test(p.slice(i + 2, i + 6))) {
+          const hex = p.slice(i + 2, i + 6);
+          push(p.slice(i, i + 6), '字符编码', bi('匹配 Unicode 码位 U+' + hex, 'Match Unicode code point U+' + hex)); i += 6;
+        }
         else if (n === 'p' && p[i + 2] === '{') {
-          const end = p.indexOf('}', i + 3), raw = end < 0 ? p.slice(i) : p.slice(i, end + 1);
-          push(raw, 'Unicode 属性', flags.includes('u') ? '匹配 Unicode 属性 ' + raw.slice(3, -1) : '需要 u 标志才能使用 Unicode 属性'); i = end < 0 ? p.length : end + 1;
+          const end = p.indexOf('}', i + 3), raw = end < 0 ? p.slice(i) : p.slice(i, end + 1), name = raw.slice(3, -1);
+          push(raw, 'Unicode 属性', bi(flags.includes('u') ? '匹配 Unicode 属性 ' + name : '需要 u 标志才能使用 Unicode 属性',
+            flags.includes('u') ? 'Match Unicode property ' + name : 'Requires the u flag for Unicode properties'));
+          i = end < 0 ? p.length : end + 1;
         }
-        else if (n === 'K') { push('\\K', 'JS 不支持', 'PCRE 专有语法 \\K，JavaScript 不支持'); i += 2; }
-        else if (/[1-9]/.test(n || '')) { push('\\' + n, '反向引用', '引用第 ' + n + ' 个捕获组匹配到的内容'); i += 2; }
-        else if (n) { push('\\' + n, '转义字面量', '按字面匹配字符「' + n + '」'); i += 2; }
-        else { push('\\', '未知', '无法可靠解释：反斜杠后缺少字符'); i++; }
+        else if (n === 'K') { push('\\K', 'JS 不支持', bi('PCRE 专有语法 \\K，JavaScript 不支持', 'PCRE-only syntax \\K is not supported in JavaScript')); i += 2; }
+        else if (/[1-9]/.test(n || '')) { push('\\' + n, '反向引用', bi('引用第 ' + n + ' 个捕获组匹配到的内容', 'Reference the content matched by capture group ' + n)); i += 2; }
+        else if (n) { push('\\' + n, '转义字面量', bi('按字面匹配字符「' + n + '」', 'Match literal character "' + n + '"')); i += 2; }
+        else { push('\\', '未知', bi('无法可靠解释：反斜杠后缺少字符', 'Cannot reliably explain: backslash is missing a following character')); i++; }
         continue;
       }
       if (c === '[') {
         const end = p.indexOf(']', i + 1), raw = end < 0 ? p.slice(i) : p.slice(i, end + 1);
         const neg = /^\[\^/.test(raw);
-        const inner = raw.slice(neg ? 2 : 1, end < 0 ? undefined : -1);
-        push(raw, '字符类', (neg ? '匹配「不」属于' : '匹配属于') + '集合 [' + inner + '] 的 1 个字符' + (/-[^-]/.test(inner) ? '（含范围）' : ''));
+        const inner = raw.slice(neg ? 2 : 1, end < 0 ? undefined : -1), ranged = /-[^-]/.test(inner);
+        const zhMean = (neg ? '匹配「不」属于' : '匹配属于') + '集合 [' + inner + '] 的 1 个字符' + (ranged ? '（含范围）' : '');
+        const enMean = (neg ? 'Match one character NOT in ' : 'Match one character in ') + 'set [' + inner + ']' + (ranged ? ' (range included)' : '');
+        push(raw, '字符类', bi(zhMean, enMean));
         i = end < 0 ? p.length : end + 1; continue;
       }
       if (c === '(') {
-        let raw = '(', type = '分组', meaning = '开始捕获分组，可从匹配结果中读取';
-        if (p.slice(i, i + 3) === '(?:') { raw = '(?:'; type = '非捕获分组'; meaning = '分组但不保存匹配结果'; }
-        else if (p.slice(i, i + 4) === '(?=') { raw = '(?='; type = '前瞻'; meaning = '要求后面匹配该内容，但不消耗字符'; }
-        else if (p.slice(i, i + 4) === '(?!') { raw = '(?!'; type = '负前瞻'; meaning = '要求后面「不」匹配该内容，不消耗字符'; }
-        else if (p.slice(i, i + 5) === '(?<=') { raw = '(?<='; type = '后顾'; meaning = '要求前面匹配该内容，不消耗字符'; }
-        else if (p.slice(i, i + 5) === '(?<!') { raw = '(?<!'; type = '负后顾'; meaning = '要求前面「不」匹配该内容，不消耗字符'; }
-        else if (p.slice(i, i + 4) === '(?>') { raw = '(?>'; type = 'JS 不支持'; meaning = 'PCRE 原子组，JavaScript 不支持'; }
+        let raw = '(', type = '分组', enType = 'Group', meaning = '开始捕获分组，可从匹配结果中读取', enMeaning = 'Start a capturing group; readable from matches';
+        if (p.slice(i, i + 3) === '(?:') { raw = '(?:'; type = '非捕获分组'; enType = 'Non-capturing group'; meaning = '分组但不保存匹配结果'; enMeaning = 'Group without capturing'; }
+        else if (p.slice(i, i + 4) === '(?=') { raw = '(?='; type = '前瞻'; enType = 'Lookahead'; meaning = '要求后面匹配该内容，但不消耗字符'; enMeaning = 'Require the following content without consuming characters'; }
+        else if (p.slice(i, i + 4) === '(?!') { raw = '(?!'; type = '负前瞻'; enType = 'Negative lookahead'; meaning = '要求后面「不」匹配该内容，不消耗字符'; enMeaning = 'Require that the following content does not match, without consuming characters'; }
+        else if (p.slice(i, i + 5) === '(?<=') { raw = '(?<='; type = '后顾'; enType = 'Lookbehind'; meaning = '要求前面匹配该内容，不消耗字符'; enMeaning = 'Require the preceding content without consuming characters'; }
+        else if (p.slice(i, i + 5) === '(?<!') { raw = '(?<!'; type = '负后顾'; enType = 'Negative lookbehind'; meaning = '要求前面「不」匹配该内容，不消耗字符'; enMeaning = 'Require that the preceding content does not match, without consuming characters'; }
+        else if (p.slice(i, i + 4) === '(?>') { raw = '(?>'; type = 'JS 不支持'; enType = 'Unsupported in JS'; meaning = 'PCRE 原子组，JavaScript 不支持'; enMeaning = 'PCRE atomic group is not supported in JavaScript'; }
         else if (p.slice(i, i + 3) === '(?<') {
           const end = p.indexOf('>', i + 3);
           raw = end < 0 ? p.slice(i) : p.slice(i, end + 1);
-          type = '命名捕获分组'; meaning = '捕获并命名为 ' + raw.slice(3, -1);
+          type = '命名捕获分组'; enType = 'Named capture group';
+          meaning = '捕获并命名为 ' + raw.slice(3, -1); enMeaning = 'Capture group named ' + raw.slice(3, -1);
         }
-        push(raw, type, meaning); i += raw.length; continue;
+        push(raw, type, bi(meaning, enMeaning)); out[out.length - 1][1] = bi(type, enType); i += raw.length; continue;
       }
-      if (c === ')') { push(')', '分组', '结束当前分组'); i++; continue; }
-      if (c === '^') { push('^', '锚点', '匹配文本开头' + (flags.includes('m') ? '或每行开头' : '')); i++; continue; }
-      if (c === '$') { push('$', '锚点', '匹配文本结尾' + (flags.includes('m') ? '或每行结尾' : '')); i++; continue; }
-      if (c === '.') { push('.', '通配符', flags.includes('s') ? '匹配任意字符（含换行）' : '匹配任意字符，但默认不匹配换行'); i++; continue; }
-      if (c === '|') { push('|', '分支', '左右两侧任选其一匹配'); i++; continue; }
+      if (c === ')') { push(')', '分组', bi('结束当前分组', 'End current group')); i++; continue; }
+      if (c === '^') { push('^', '锚点', bi('匹配文本开头' + (flags.includes('m') ? '或每行开头' : ''), 'Match start of ' + (flags.includes('m') ? 'a line' : 'text'))); i++; continue; }
+      if (c === '$') { push('$', '锚点', bi('匹配文本结尾' + (flags.includes('m') ? '或每行结尾' : ''), 'Match end of ' + (flags.includes('m') ? 'a line' : 'text'))); i++; continue; }
+      if (c === '.') { push('.', '通配符', bi(flags.includes('s') ? '匹配任意字符（含换行）' : '匹配任意字符，但默认不匹配换行', flags.includes('s') ? 'Match any character including newline' : 'Match any character except newline by default')); i++; continue; }
+      if (c === '|') { push('|', '分支', bi('左右两侧任选其一匹配', 'Match either the left or right branch')); i++; continue; }
       if (c === '*' || c === '+' || c === '?') {
         let raw = c, lazy = false;
         if (p[i + 1] === '?') { raw += '?'; lazy = true; }
-        const mean = c === '*' ? '重复 0 次或多次' : c === '+' ? '重复 1 次或多次' : '重复 0 次或 1 次';
-        push(raw, '量词', mean + (lazy ? '，尽可能少（惰性）' : '，尽可能多（贪婪）')); i += raw.length; continue;
+        const zhMean = c === '*' ? '重复 0 次或多次' : c === '+' ? '重复 1 次或多次' : '重复 0 次或 1 次';
+        const enMean = c === '*' ? 'Repeat zero or more times' : c === '+' ? 'Repeat one or more times' : 'Repeat zero or one time';
+        push(raw, '量词', bi(zhMean + (lazy ? '，尽可能少（惰性）' : '，尽可能多（贪婪）'), enMean + (lazy ? ', as few as possible (lazy)' : ', as many as possible (greedy)'))); i += raw.length; continue;
       }
       if (c === '{') {
         const m = /^\{(\d+)(,(\d*)?)?\}/.exec(p.slice(i));
         if (m) {
           let raw = m[0], lazy = false;
-          const mean = m[2] ? (m[3] ? '重复 ' + m[1] + ' 至 ' + m[3] + ' 次' : '重复至少 ' + m[1] + ' 次') : '重复恰好 ' + m[1] + ' 次';
+          const zhMean = m[2] ? (m[3] ? '重复 ' + m[1] + ' 至 ' + m[3] + ' 次' : '重复至少 ' + m[1] + ' 次') : '重复恰好 ' + m[1] + ' 次';
+          const enMean = m[2] ? (m[3] ? 'Repeat ' + m[1] + ' to ' + m[3] + ' times' : 'Repeat at least ' + m[1] + ' times') : 'Repeat exactly ' + m[1] + ' times';
           if (p[i + raw.length] === '?') { raw += '?'; lazy = true; }
-          push(raw, '量词', mean + (lazy ? '，尽可能少（惰性）' : '')); i += raw.length; continue;
+          push(raw, '量词', bi(zhMean + (lazy ? '，尽可能少（惰性）' : ''), enMean + (lazy ? ', as few as possible (lazy)' : ''))); i += raw.length; continue;
         }
       }
       let j = i;
       const special = '\\`[]()^$.|*+?{}';
       while (j < p.length && special.indexOf(p[j]) < 0) j++;
       if (j === i) j = i + 1;
-      push(p.slice(i, j), '字面量', '按字面匹配文本「' + p.slice(i, j) + '」'); i = j;
+      const lit = p.slice(i, j);
+      push(lit, '字面量', bi('按字面匹配文本「' + lit + '」', 'Match literal text "' + lit + '"')); i = j;
     }
     return out;
   }
   function risksOf(pattern, flags) {
     const r = [];
-    if (/\([^)]*[+*][^)]*\)[+*?]/.test(pattern)) r.push('检测到嵌套量词（如 (a+)+），在长输入上可能引发灾难性回溯；建议改法：限制输入长度，或改为 (a*) 单次匹配后在代码里校验，避免量词嵌套。');
-    if (/(\.\*){2,}|(\.\+){2,}/.test(pattern) || /\(\w+\|\w+\w+\)\+/.test(pattern)) r.push('存在重复的宽泛匹配分支，回溯风险较高；建议改法：缩小字符类范围并加长度上限（如 {1,64}）。');
-    if (pattern.includes('.') && !flags.includes('s')) r.push('`.` 默认不匹配换行；建议改法：需要跨行就开启 s 标志，否则保持默认并明确禁止换行。');
-    if (/\\K|\(\?>/.test(pattern)) r.push('包含 PCRE 专有语法，JavaScript 不支持；建议改法：\\K 用捕获组或后顾 (?<=…) 改写，原子组 (?>...) 用前瞻 + 捕获组改写。');
-    if (/\\(?![dDwWsSbBntrfv0xuK1-9])[A-Za-z]/.test(pattern)) r.push('存在未知转义序列，无法可靠解释；建议改法：确认意图后改为 JS 支持的转义（如 \\d / \\w），或按字面量书写。');
-    if (flags.includes('g')) r.push('带 g 标志的 exec 预览已对零宽匹配做 lastIndex 保护；建议改法：循环时显式重置 lastIndex，或改用 matchAll。');
+    if (/\([^)]*[+*][^)]*\)[+*?]/.test(pattern)) r.push(bi('检测到嵌套量词（如 (a+)+），在长输入上可能引发灾难性回溯；建议改法：限制输入长度，或改为 (a*) 单次匹配后在代码里校验，避免量词嵌套。', 'Nested quantifier detected (e.g. (a+)+); long inputs may cause catastrophic backtracking; fix: limit input length, or match (a*) once and validate in code to avoid nested quantifiers.'));
+    if (/(\.\*){2,}|(\.\+){2,}/.test(pattern) || /\(\w+\|\w+\w+\)\+/.test(pattern)) r.push(bi('存在重复的宽泛匹配分支，回溯风险较高；建议改法：缩小字符类范围并加长度上限（如 {1,64}）。', 'Repeated broad matching branches detected; backtracking risk is high; fix: narrow character classes and add a length cap (e.g. {1,64}).'));
+    if (pattern.includes('.') && !flags.includes('s')) r.push(bi('`.` 默认不匹配换行；建议改法：需要跨行就开启 s 标志，否则保持默认并明确禁止换行。', '`.` does not match newlines by default; fix: enable the s flag if cross-line matching is needed, otherwise keep the default and disallow newlines explicitly.'));
+    if (/\\K|\(\?>/.test(pattern)) r.push(bi('包含 PCRE 专有语法，JavaScript 不支持；建议改法：\\K 用捕获组或后顾 (?<=…) 改写，原子组 (?>...) 用前瞻 + 捕获组改写。', 'Contains PCRE-only syntax unsupported by JavaScript; fix: rewrite \\K with a capture group or lookbehind (?<=...), and atomic groups (?>...) with lookahead plus capture groups.'));
+    if (/\\(?![dDwWsSbBntrfv0xuK1-9])[A-Za-z]/.test(pattern)) r.push(bi('存在未知转义序列，无法可靠解释；建议改法：确认意图后改为 JS 支持的转义（如 \\d / \\w），或按字面量书写。', 'Contains an unknown escape sequence that cannot be explained reliably; fix: confirm intent and use a supported JS escape (e.g. \\d / \\w), or write it literally.'));
+    if (flags.includes('g')) r.push(bi('带 g 标志的 exec 预览已对零宽匹配做 lastIndex 保护；建议改法：循环时显式重置 lastIndex，或改用 matchAll。', 'The g-flag exec preview guards lastIndex for zero-width matches; fix: reset lastIndex explicitly in loops, or use matchAll.'));
     return r;
   }
   T.register({
@@ -1787,22 +1845,23 @@
           risky.forEach(r => box.appendChild(U.dom('div', '', '· ' + r)));
           risksBox.appendChild(box);
         } else risksBox.appendChild(U.dom('p', 'hint', t('tool.regex-explain.noRisk', '未检测到明显的回溯 / 兼容性风险（启发式检查，仍建议人工复核）。')));
-        summary.textContent = localizeStat('一句话总览：' + tokens.map(x => x[2]).join('，然后 ') + '。');
-        const used = f ? Object.keys(FLAG_INFO).filter(k => f.includes(k)).map(k => k + ' — ' + FLAG_INFO[k]) : ['未启用'];
-        flagsOut.textContent = localizeStat('Flags：' + used.join('；'));
+        summary.textContent = bi('一句话总览：', 'Overview: ') + tokens.map(x => x[2]).join(bi('，然后 ', ', then ')) + bi('。', '.');
+        const used = f ? Object.keys(FLAG_INFO).filter(k => f.includes(k)).map(k => k + ' — ' + FLAG_INFO[k]) : [bi('未启用', 'none')];
+        flagsOut.textContent = bi('Flags：', 'Flags: ') + used.join(bi('；', '; '));
         if (test.value) {
           const r = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
           const out = []; let m, c = 0;
+          const qOpen = bi('「', '"'), qClose = bi('」', '"');
           while ((m = r.exec(test.value)) !== null && c < 50) {
-            out.push('#' + (c + 1) + '  index=' + m.index + '  「' + m[0] + '」');
+            out.push('#' + (c + 1) + '  index=' + m.index + '  ' + qOpen + m[0] + qClose);
             if (m[0] === '') r.lastIndex++;
             c++;
           }
           matches.textContent = out.length ? out.join('\n') : t('tool.regex-explain.noMatch', '无匹配');
         } else matches.textContent = t('tool.regex-explain.testHint', '—（可粘贴测试文本）');
-        lastText = '正则：/' + p.source + '/' + f + '\n' +
+        lastText = bi('正则：', 'Regex: ') + '/' + p.source + '/' + f + '\n' +
           tokens.map(t => t[0] + '\t' + t[1] + '\t' + t[2]).join('\n') + '\n' + summary.textContent + '\n' + flagsOut.textContent +
-          (risky.length ? '\n风险：\n' + risky.join('\n') : '');
+          (risky.length ? '\n' + bi('风险：', 'Risks:') + '\n' + risky.join('\n') : '');
         const near = usageWarn(rawLen, 500, '字符');
         setStat(root, '解释完成 · ' + tokens.length + ' 个片段' +
           (p.truncated ? ' · 已截断到 500 字符，尾部 ' + (rawLen - 500) + ' 字符未解释；建议拆分或精简正则' : '') + near,
