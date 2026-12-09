@@ -56,10 +56,10 @@ const NEW_IDS = [
 ];
 
 describe('扩展工具接入', () => {
-  it('26 个新工具全部注册且总数达到 98', () => {
+  it('26 个新工具全部注册且总数达到 96', () => {
     const ids = window.TywKit.tools.map(t => t.id);
     NEW_IDS.forEach(id => expect(ids, `${id} should be registered`).toContain(id));
-    expect(ids.length).toBe(98);
+    expect(ids.length).toBe(96);
     expect(new Set(ids).size).toBe(ids.length);
   });
 
@@ -84,7 +84,7 @@ describe('扩展工具接入', () => {
     });
   });
 
-  it('98 个工具均可渲染并初始化', () => {
+  it('96 个工具均可渲染并初始化', () => {
     window.TywKit.tools.forEach(tool => {
       const t = mountTool(tool.id);
       expect(t.host.querySelector('.tw'), `${tool.id} should render .tw`).toBeTruthy();

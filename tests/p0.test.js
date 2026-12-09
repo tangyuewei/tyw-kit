@@ -45,12 +45,12 @@ function mountTool(id) {
 const P0_IDS = [
   'spring-config-convert', 'spring-secret-mask',
   'ssh-command-builder', 'ssh-file-transfer', 'ssh-config-generator', 'firewall-rule-builder',
-  'maven-command-builder', 'maven-mirror-config', 'maven-install-jar', 'maven-dependency-tree',
+  'maven-toolkit',
   'mysql-cli-builder', 'redis-cli-builder', 'java-deploy-script',
 ];
 
 describe('P0 工具注册与接入', () => {
-  it('13 个 P0 工具全部注册且无重复', () => {
+  it('10 个 P0 工具全部注册且无重复', () => {
     const ids = window.TywKit.tools.map((t) => t.id);
     P0_IDS.forEach((id) => expect(ids, `${id} should be registered`).toContain(id));
     expect(new Set(ids).size).toBe(ids.length);
@@ -109,9 +109,9 @@ describe('Spring Boot 配置工具', () => {
   });
 });
 
-describe('Maven 工具', () => {
+describe('Maven 工具（四场景合并）', () => {
   it('命令生成包含勾选参数与风险提示', () => {
-    const t = mountTool('maven-command-builder');
+    const t = mountTool('maven-toolkit');
     expect(t.out()).toBe('mvn clean install');
     t.check('#skip', true);
     t.check('#offline', true);
@@ -121,15 +121,20 @@ describe('Maven 工具', () => {
     expect(t.warn()).toContain('跳过测试');
   });
 
-  it('镜像配置内置阿里云地址并提示 mirrorOf=* 影响', () => {
-    const t = mountTool('maven-mirror-config');
+  it('镜像配置内置多个国内地址并提示 mirrorOf=* 影响', () => {
+    const t = mountTool('maven-toolkit');
+    t.click('scene-mirror');
     expect(t.out()).toContain('https://maven.aliyun.com/repository/public');
+    expect(t.out()).toContain('<mirrorOf>central</mirrorOf>');
+    expect(t.host.querySelectorAll('#preset option').length).toBeGreaterThanOrEqual(5);
+    t.set('#mirrorOf', '*');
     expect(t.out()).toContain('<mirrorOf>*</mirrorOf>');
     expect(t.warn()).toContain('mirrorOf=*');
   });
 
   it('本地 JAR 命令包含必需坐标与 generatePom', () => {
-    const t = mountTool('maven-install-jar');
+    const t = mountTool('maven-toolkit');
+    t.click('scene-jar');
     expect(t.out()).toContain('mvn install:install-file');
     expect(t.out()).toContain("-Dfile='/path/to/your.jar'");
     t.check('#pom', true);
@@ -139,7 +144,8 @@ describe('Maven 工具', () => {
   });
 
   it('依赖树命令包含过滤与 verbose', () => {
-    const t = mountTool('maven-dependency-tree');
+    const t = mountTool('maven-toolkit');
+    t.click('scene-tree');
     expect(t.out()).toContain("-Dincludes='org.springframework:*'");
     t.check('#verbose', true);
     t.click('run');

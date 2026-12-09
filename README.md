@@ -5,7 +5,7 @@
 **给 AI 编程用的「上下文工作台」——把需求、代码、Diff、配置加工成 Agent 能直接吃的结构化输入。**
 
 [![Deploy](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml/badge.svg)](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml)
-[![Tools](https://img.shields.io/badge/tools-98-brightgreen.svg)](#工具矩阵)
+[![Tools](https://img.shields.io/badge/tools-96-brightgreen.svg)](#工具矩阵)
 [![i18n](https://img.shields.io/badge/i18n-中文%20%2F%20English-orange.svg)](#中英文与移动端)
 
 [在线使用](https://tools.tangyuewei.com) · [报告问题](https://github.com/tangyuewei/tyw-kit/issues)
@@ -48,7 +48,7 @@
 | MCP 配置生成器 | stdio / http 两类 `mcpServers` 片段 |
 | SKILL.md 校验器 | frontmatter、章节、示例与长行检查 |
 
-### 传统开发工具（82 个）
+### 传统开发工具（80 个）
 
 覆盖前端、后端、运维、数据编解码、文本处理、生成器、开发参考八大分类，详见下方工具矩阵。
 
@@ -69,16 +69,16 @@ HTML 实体 · CSS 单位转换 · 颜色与渐变生成 · Flex / Grid 代码�
 </details>
 
 <details>
-<summary><b>后端工具 · 22</b></summary>
+<summary><b>后端工具 · 19</b></summary>
 
-URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码 · Spring 配置互转 · 配置脱敏 · Maven 命令生成 · Maven 镜像配置 · 本地 JAR 安装 · 依赖树命令 · Cron 生成器 / 校验 · Mapper ↔ XML 骨架 · EXPLAIN 字段解读 · JVM 参数生成器 · Nacos 配置片段 · curl 命令生成器
+URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码 · Spring 配置互转 · 配置脱敏 · Maven 常用操作（命令 / 镜像 / 本地 JAR / 依赖树） · Cron 生成器 / 校验 · Mapper ↔ XML 骨架 · EXPLAIN 字段解读 · JVM 参数生成器 · Nacos 配置片段 · curl 命令生成器
 
 </details>
 
 <details>
-<summary><b>运维工具 · 21</b></summary>
+<summary><b>运维工具 · 22</b></summary>
 
-Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成 · SSH 命令生成 · 文件上传 / 下载 · SSH Config 生成 · 防火墙端口规则 · MySQL 客户端命令 · Redis 客户端命令 · Java 启停脚本 · IPv4 子网计算器 · docker run → Compose · systemd unit 生成器 · 日志模式提取与脱敏
+Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成 · SSH 命令生成 · 文件上传 / 下载 · SSH Config 生成 · 防火墙端口规则 · MySQL 客户端命令 · Redis 客户端命令 · Java 启停脚本 · IPv4 子网计算器 · docker run → Compose · systemd unit 生成器 · 日志模式提取与脱敏 · 国内镜像加速配置
 
 </details>
 
@@ -116,7 +116,7 @@ index.html                  页面入口与静态文案（data-i18n 标记）
 assets/css/main.css         视觉系统、响应式、reduced-motion 降级
 assets/js/core.js           工具注册中心、UI 助手、i18n 基础设施
 assets/js/app.js            首页渲染、分类/Tab/搜索、命令面板、hash 路由
-assets/js/tools/*.js        21 个工具模块 + 2 个公共助手（P0 / Roadmap），按分类组织
+assets/js/tools/*.js        22 个工具模块 + 3 个公共助手（P0 / Roadmap / Mirror），按分类组织
 ```
 
 - **工具注册**：`window.TywKit.register({ id, name, desc, icon, tags, category, html, init })`。
@@ -141,7 +141,7 @@ npm run test:watch   # 开发时监听文件变化
 
 测试在 happy-dom 中按 `index.html` 的顺序加载真实工具脚本，通过渲染工具 HTML、调用 `init()`、点击按钮 / 触发 input 事件断言输出，覆盖纯本地转换、边界条件与 i18n 渲染。测试不改动生产代码，也不需要网络。
 
-当前 **120/120 通过**：原有 37 项（17 基础 + 20 P0 专项）+ 扩展规划 83 项（26 个新工具每个含成功 / 边界 / 错误三类用例，另有注册、脚本链、双语键一致性与双轮按钮遍历）。验收遍历全部 98 工具的渲染与 `init()`，并对 26 个新工具执行默认输入与清空输入双轮按钮遍历，检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。
+当前 **127/127 通过**：原有 37 项（17 基础 + 20 P0 专项）+ 扩展规划 83 项 + 镜像与合并专项 7 项。验收遍历全部 96 工具的渲染与 `init()`，并对 26 个扩展工具执行默认输入与清空输入双轮按钮遍历，检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。
 
 ## 部署
 
@@ -181,8 +181,11 @@ npm run test:watch   # 开发时监听文件变化
 | `assets/js/tools/{frontend,backend,ops}.js` | 前端 12 / 后端 10 / 运维 10 个传统工具 |
 | `assets/js/tools/{format,text,gen}.js` | 编解码 4 / 文本 3 / 生成器 4 个工具 |
 | `assets/js/tools/p0-common.js` | P0 工具公共助手：i18n、表单构造、风险提示、命令转义 |
+| `assets/js/tools/roadmap-common.js` | 扩展工具公共工厂：表单渲染、输出与状态 |
+| `assets/js/tools/mirror-common.js` | 国内镜像目录与配置生成器：7 类生态、每类 5+ 地址 |
 | `assets/js/tools/springboot.js` | Spring 配置互转、配置脱敏 |
-| `assets/js/tools/maven.js` | Maven 命令、镜像配置、本地 JAR 安装、依赖树 |
+| `assets/js/tools/maven.js` | Maven 常用操作：命令 / 镜像 / 本地 JAR / 依赖树四场景合并 |
+| `assets/js/tools/mirror-accelerator.js` | 国内镜像加速配置：Maven / npm / Node.js / Docker / pip / Go / Gradle |
 | `assets/js/tools/remoteops.js` | SSH 命令、scp/rsync 文件传输、SSH Config |
 | `assets/js/tools/securityops.js` | 防火墙端口规则 |
 | `assets/js/tools/databaseops.js` | MySQL / Redis 客户端命令 |

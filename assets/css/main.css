@@ -47,6 +47,12 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-
 .top-act{display:flex;gap:8px}
 .icon-btn{width:34px;height:34px;border:1px solid var(--line);background:var(--panel);color:var(--fg2);border-radius:9px;cursor:pointer;font-size:15px;display:grid;place-items:center;transition:.18s}
 .icon-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.icon-btn.search-trigger{width:auto;min-width:132px;height:34px;padding:0 8px 0 11px;display:inline-flex;align-items:center;gap:8px;border-radius:9px;border:1px solid var(--line2);background:var(--panel);color:var(--fg2);font-size:13px;white-space:nowrap}
+.search-trigger .s-ico{font-size:16px;color:var(--cyan)}
+.search-trigger kbd{margin-left:auto;font-size:10px;padding:2px 5px;border:1px solid var(--line2);border-radius:5px;color:var(--muted)}
+.icon-btn.search-trigger:hover{border-color:var(--cyan);color:var(--cyan);background:color-mix(in srgb,var(--cyan) 8%,var(--panel))}
+.icon-btn.search-trigger:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;box-shadow:var(--sh-focus)}
+.icon-btn.search-trigger:active{transform:translateY(1px)}
 
 .hero{padding:clamp(60px,10vw,120px) clamp(20px,5vw,64px) 70px}
 .hero-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
@@ -80,11 +86,13 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-
 .kicker{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--muted);margin:0 0 6px}
 .browse h2{font-size:26px;margin:0;letter-spacing:-.5px}
 .browse-note{color:var(--muted);font-size:12px;margin:0}
-.searchbox{display:flex;align-items:center;gap:12px;border:1px solid var(--line2);background:var(--panel);border-radius:12px;padding:0 16px;height:52px;transition:.2s}
-.searchbox:focus-within{border-color:var(--cyan);box-shadow:0 0 0 3px color-mix(in srgb,var(--cyan) 12%,transparent)}
-.s-ico{color:var(--cyan);font-size:20px}
-.searchbox input{flex:1;background:none;border:0;outline:0;color:var(--fg);font-size:14px;font-family:var(--sans)}
+.searchbox{width:100%;height:52px;padding:0 16px;gap:12px;border:1px solid var(--line2);border-radius:12px;background:var(--panel);box-sizing:border-box;display:flex;align-items:center;transition:.2s}
+.searchbox:focus-within{border-color:var(--cyan);box-shadow:0 0 0 3px color-mix(in srgb,var(--cyan) 12%,transparent);background:color-mix(in srgb,var(--cyan) 4%,var(--panel))}
+.s-ico{flex:0 0 20px;font-size:20px;color:var(--cyan)}
+.searchbox input{flex:1 1 auto;min-width:0;width:0;appearance:none;-webkit-appearance:none;background:none;border:0;outline:0;box-shadow:none;padding:0;font-size:14px;line-height:20px;color:var(--fg);font-family:var(--sans);caret-color:var(--cyan)}
+.searchbox input::-webkit-search-cancel-button,.searchbox input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
 .searchbox input::placeholder{color:var(--muted)}
+.searchbox kbd{flex:0 0 auto;font-size:11px;line-height:16px;padding:3px 7px;border:1px solid var(--line2);border-radius:6px;color:var(--muted);user-select:none;pointer-events:none}
 kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line2);border-radius:6px;padding:3px 7px;color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:nowrap;align-items:center;overflow-x:auto;scrollbar-width:thin;margin:20px 0 28px;padding-bottom:6px}
 .filters::-webkit-scrollbar{height:6px}
@@ -315,6 +323,14 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line2);border-
 .tab:hover{color:var(--cyan)}
 .tab.on{background:var(--ai-tint);color:var(--cyan)}
 .tab.on::after{content:"";position:absolute;left:10px;right:10px;bottom:-2px;height:2px;background:var(--grad-accent)}
+.scene-tabs{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line2);border-radius:10px;background:color-mix(in srgb,var(--panel) 60%,transparent)}
+.scene-tabs .tab{border:0;border-radius:7px;padding:6px 11px}
+.scene-tabs .tab.on::after{display:none}
+.tw-bar .bar-spacer{flex:1 1 auto}
+.scene-hint{margin:0 0 14px;font-size:12px;line-height:1.6;color:var(--muted)}
+.mirror-list{margin-top:16px}
+.mirror-list-box{border-top:1px solid var(--line);padding-top:12px}
+.mirror-list-h{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
 .file-list{display:grid;gap:10px}
 .file-card{border:1px solid var(--line);border-radius:var(--r-md);padding:12px;transition:border-color var(--t-base)}
 .file-card:hover{border-color:var(--line2)}
@@ -392,6 +408,7 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line2);border-
   .pal-box{width:min(94vw,600px)}
   .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .tw-grid{grid-template-columns:1fr}
+  .searchbox{height:48px;padding:0 12px;gap:8px}
   /* iOS Safari 在 <16px 输入框聚焦时会自动缩放，320–820 全区间统一 16px */
   .searchbox input,.pal-box input,.inp,.sel,.ta{font-size:16px}
 }
@@ -412,6 +429,16 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line2);border-
   .ta{min-height:220px}
   .stat-num b{font-size:24px}
   .foot{flex-direction:column;gap:6px}
+  .searchbox kbd{display:none}
+  .icon-btn.search-trigger{height:44px;min-width:0;padding:0 12px}
+  .search-trigger [data-i18n="ui.search"]{display:none}
+  .scene-tabs{width:100%;overflow-x:auto}
+  .scene-tabs .tab{flex:1 1 0;text-align:center;padding:6px 4px;white-space:nowrap}
+}
+@media(max-width:360px){
+  .search-trigger kbd{display:none}
+  .topbar{gap:8px;padding:0 12px}
+  .icon-btn.search-trigger{width:44px;padding:0;justify-content:center}
 }
 
 /* --- 3.13 动效降级：CSS 双保险 --- */

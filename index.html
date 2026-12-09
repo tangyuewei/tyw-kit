@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TywKit · AI 编程的上下文工作台</title>
-<meta name="description" content="给开发者用的离线工具站：AI 编程、前端、后端、运维、数据编解码、文本处理、生成器与开发参考共 8 个分类、98 个工具。全部在浏览器本地计算，数据永不离开浏览器。" data-i18n="ui.metaDesc">
+<meta name="description" content="给开发者用的离线工具站：AI 编程、前端、后端、运维、数据编解码、文本处理、生成器与开发参考共 8 个分类、96 个工具。全部在浏览器本地计算，数据永不离开浏览器。" data-i18n="ui.metaDesc">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='30' fill='%2322d3ee' text-anchor='middle'%3E%26gt;_%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/main.css">
 </head>
@@ -15,7 +15,7 @@
   <a class="brand" href="#/"><span class="logo">&gt;_</span><span class="brand-txt">tyw<span>kit</span></span></a>
   <nav class="nav"><a href="#spotlight" id="navAi" data-i18n="ui.navAi">AI 工具</a><a href="#browse" id="navLegacy" data-i18n="ui.navLegacy">传统工具</a><a href="https://tangyuewei.com" target="_blank" rel="noopener"><span data-i18n="ui.navBlog">博客</span> ↗</a></nav>
   <div class="top-act">
-    <button class="icon-btn" id="paletteBtn" title="搜索 (⌘K)" data-i18n-title="ui.searchTitle" aria-label="打开命令面板">⌕</button>
+    <button class="icon-btn search-trigger" id="paletteBtn" title="搜索 (⌘K)" data-i18n-title="ui.searchTitle" aria-label="打开命令面板"><span class="s-ico" aria-hidden="true">⌕</span><span data-i18n="ui.search">搜索</span><kbd data-i18n="ui.searchShortcut">⌘ K</kbd></button>
     <button class="icon-btn" id="langBtn" title="中英文切换" data-i18n-title="ui.toggleLang" aria-label="中英文切换">EN</button>
     <button class="icon-btn" id="themeBtn" title="切换主题" data-i18n-title="ui.themeTitle" aria-label="切换明暗主题">◐</button>
   </div>
@@ -30,8 +30,8 @@
         <p class="lede hero-rise" style="--i:2"><span data-i18n="ui.ledeA">把需求、代码、diff、配置，</span><br><span data-i18n="ui.ledeB">加工成 Agent 能直接吃的输入。</span></p>
         <div class="hero-stats hero-rise" style="--i:3">
           <div class="stat-num"><b data-stat="ai" data-count="8">8</b><span data-i18n="ui.statAi">AI TOOLS</span></div>
-          <div class="stat-num"><b data-stat="total" data-count="72">72</b><span data-i18n="ui.statTotal">TOOLS</span></div>
-          <div class="stat-num"><b data-stat="backend" data-count="16">16</b><span data-i18n="ui.statBackend">BACKEND</span></div>
+          <div class="stat-num"><b data-stat="total" data-count="96">96</b><span data-i18n="ui.statTotal">TOOLS</span></div>
+          <div class="stat-num"><b data-stat="backend" data-count="19">19</b><span data-i18n="ui.statBackend">BACKEND</span></div>
           <div class="stat-num"><b data-count="100" data-suffix="%">100%</b><span data-i18n="ui.statLocal">LOCAL</span></div>
         </div>
         <button class="cta hero-rise" style="--i:4" id="ctaBtn"><span data-i18n="ui.cta">开始构建上下文</span> <span>→</span></button>
@@ -83,7 +83,7 @@
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden data-i18n="ui.empty">没有匹配的工具，换个关键词试试。</p>
     <div class="collapse" id="legacyFold">
-      <button class="collapse-hd" id="legacyToggle" aria-expanded="false" aria-controls="legacyBody">展开 82 个传统工具 <span>▾</span></button>
+      <button class="collapse-hd" id="legacyToggle" aria-expanded="false" aria-controls="legacyBody">展开 80 个传统工具 <span>▾</span></button>
       <div class="collapse-bd" id="legacyBody"><div><div class="grid" id="legacyGrid"></div></div></div>
     </div>
   </section>
@@ -98,7 +98,7 @@
   </section>
 </main>
 
-<footer class="foot"><span>© 2026 tangyuewei · TywKit</span><span id="footTools">本地运行 · 隐私优先 · 46 TOOLS / 8 分类</span></footer>
+<footer class="foot"><span>© 2026 tangyuewei · TywKit</span><span id="footTools">本地运行 · 隐私优先 · 96 TOOLS / 8 分类</span></footer>
 
 <div class="pal" id="palette" hidden role="dialog" aria-modal="true" aria-label="工具搜索">
   <div class="pal-mask" data-close></div>
@@ -117,6 +117,7 @@
 <script src="assets/js/tools/convert.js"></script>
 <script src="assets/js/tools/web.js"></script>
 <script src="assets/js/tools/p0-common.js"></script>
+<script src="assets/js/tools/mirror-common.js"></script>
 <script src="assets/js/tools/roadmap-common.js"></script>
 <script src="assets/js/tools/ai-workflow.js"></script>
 <script src="assets/js/tools/backend-extra.js"></script>
@@ -126,6 +127,7 @@
 <script src="assets/js/tools/frontend-extra.js"></script>
 <script src="assets/js/tools/springboot.js"></script>
 <script src="assets/js/tools/maven.js"></script>
+<script src="assets/js/tools/mirror-accelerator.js"></script>
 <script src="assets/js/tools/remoteops.js"></script>
 <script src="assets/js/tools/securityops.js"></script>
 <script src="assets/js/tools/databaseops.js"></script>

@@ -41,6 +41,14 @@
     ['#themeBtn', 'ui.themeTitle', '切换主题'],
     ['#tvBack', 'ui.backHome', '返回首页']
   ];
+
+  // 旧 Maven 独立工具路由保留为别名，打开后直达合并工具的对应场景。
+  const TOOL_ALIASES = {
+    'maven-command-builder': ['maven-toolkit', 'command'],
+    'maven-mirror-config': ['maven-toolkit', 'mirror'],
+    'maven-install-jar': ['maven-toolkit', 'jar'],
+    'maven-dependency-tree': ['maven-toolkit', 'tree']
+  };
   ariaMap.forEach(([sel, key, fallback]) => {
     const el = $(sel);
     if (el) el.setAttribute('aria-label', tr(key, fallback));
@@ -432,7 +440,7 @@
     setCategory(activeCat, false);
   }
 
-  function showTool(t) {
+  function showTool(t, scene) {
     hero.hidden = true; spotlight.hidden = true; roleEntry.hidden = true; browse.hidden = true; tv.hidden = false;
     document.title = t.name + ' · TywKit';
     $('#tvName').textContent = t.name;
@@ -447,7 +455,7 @@
       el.style.animationDuration = '360ms';
     });
     if (typeof t.init === 'function') {
-      try { t.init(mount); }
+      try { t.init(mount, scene); }
       catch (e) { U.notify(tr('ui.toolInitFail', '工具初始化失败：') + e.message, 'warn'); console.error(e); }
     }
     renderRelated(t);
@@ -465,8 +473,12 @@
       }, 30);
       return;
     }
-    const t = raw ? T.get(decodeURIComponent(raw)) : null;
-    if (t) showTool(t); else showHome();
+    let id = decodeURIComponent(raw);
+    let scene = null;
+    const alias = TOOL_ALIASES[id];
+    if (alias) { scene = alias[1]; id = alias[0]; }
+    const t = id ? T.get(id) : null;
+    if (t) showTool(t, scene); else showHome();
   }
 
   $('#tvBack').onclick = () => { location.hash = '#/'; };

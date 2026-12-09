@@ -1,7 +1,7 @@
 # TywKit 工具扩展规划（v1.2.0 起）
 
-> 状态：**已实施完成**（评审通过后于 2026-12-09 执行全部 A / B / C 批次）。
-> 基线：`main @ 340110a`，72 工具 / 37 项测试；交付后：**98 工具 / 120 项测试全绿** / 中英词条各 2656 条。
+> 状态：A / B / C 批次已实施完成；v1.3.0 同类合并与镜像加速已实施完成（2026-12-09）。
+> 基线：`main @ 340110a`，72 工具 / 37 项测试；v1.2.0 交付后 98 工具 / 120 项测试；v1.3.0 交付后 **96 工具 / 127 项测试全绿**。
 
 ---
 
@@ -149,3 +149,75 @@
 **验收结论**：注册中心 98 工具（AI 16 / 前端 13 / 后端 22 / 运维 21 / 编解码 16 / 文本 5 / 生成器 5），无重复 id；98 个工具全部渲染并初始化零异常；26 个新工具默认输入与清空输入双轮按钮遍历零异常；中英词条键一一对应；`node --check` 覆盖全部新增 JS。
 
 **已知约束仍适用**：Cron 下次执行时间按本地时区近似；JSONPath 与 docker run 仅支持高频子集；日志脱敏不能替代专业 DLP。
+
+---
+
+## 9. 同类合并与镜像加速（v1.3.0，已实施）
+
+### 9.1 合并判定原则
+
+| 判定 | 标准 | 处理 |
+|---|---|---|
+| 合并 | 同一生态 / 协议、输入输出形态相近、用户意图是同一件事的不同参数 | 一个工具 + 场景切换，并保留旧 hash 路由别名 |
+| 保留 | 输入域不同、产物用途不同，或合并后会引入明显的操作步骤嵌套 | 保持独立，通过「相关工具」互链 |
+| 增强 | 能力高度重叠但深度不同（如速查 vs 生成） | 优先扩展既有工具，不新增卡片 |
+
+### 9.2 合并清单
+
+| 分组 | 原工具数 | 处置 | 结果 / 建议 |
+|---|---:|---|---|
+| Maven：命令生成 / 镜像配置 / 本地 JAR 安装 / 依赖树 | 4 | **已合并** | `maven-toolkit` 一个工具、四场景；旧 4 个 hash 路由直达对应场景 |
+| SSH：命令生成 / 文件传输 / SSH Config | 3 | 建议合并 | 同一协议，归为「SSH 工具箱」三场景；`ssh-tunnel-gen` 可作为第四场景 |
+| Spring：配置互转 / 配置脱敏 | 2 | 建议合并 | 同一配置文件处理链路，归为「Spring 配置工具箱」 |
+| 颜色：颜色转换 / 颜色与渐变生成 | 2 | 建议合并 | 均为 HEX/RGB/HSL 变换，渐变是附加产物 |
+| Cron：速查 / 生成器 | 2 | 建议合并 | 速查作为生成器的「参考」场景，避免两个入口 |
+| URL：编解码 / 解析与重建 | 2 | 建议合并 | 同属 URL 处理，输出格式互补 |
+| 文本 Diff / JSON 差异对照 | 2 | 保留 | 输入结构不同（纯文本 vs JSON 路径），合并会削弱各自定位 |
+| 正则测试器 / 正则解释器 | 2 | 保留 | 一个验证匹配，一个解释语法，使用阶段不同 |
+
+本轮仅实施用户明确点名的 Maven 合并；其余列为 v1.4 批次 D 候选，避免一次性大规模改动破坏既有路由与测试。
+
+### 9.3 镜像加速能力
+
+- 工具：`mirror-accelerator`（运维分类），共享目录 `mirror-common.js`；`maven-toolkit` 的镜像场景复用同一目录，避免地址来源分叉。
+- 生态与地址数：Maven 5、npm 5、Node.js 5、Docker 6、pip 5、Go 5、Gradle 6；全部为 2026-12 联网核验的国内公开地址，均为 https。
+- 产物形态：Maven `settings.xml` mirror、npm `.npmrc` / `npm config`、Node.js `NVM_NODEJS_ORG_MIRROR` / `nvm node_mirror`、Docker `daemon.json`、pip `pip config`、Go `go env -w GOPROXY`、Gradle `settings.gradle` / wrapper。
+- 安全约束：只生成不执行；`mirrorOf=*`、Docker 旧加速器停服、云厂商专属加速器仅限内网、pip `trusted-host` 降权等均给出风险提示。
+
+### 9.4 验收
+
+`npm test` 127/127；96 工具渲染与 `init()` 零异常；7 项镜像与合并专项测试（地址数量 / https / 去重 / 生成器 / 场景切换 / 脚本链 / 路由别名）通过。
+
+---
+
+## 10. 后续工具规划（v1.4 候选）
+
+### 批次 D · 去重收敛（5 项，96 → 91）
+
+| ID | 动作 | 说明 |
+|---|---|---|
+| `ssh-toolkit` | 3 → 1 | 合并 SSH 命令 / 文件传输 / Config，新增端口转发场景；保留旧路由别名 |
+| `spring-config-toolkit` | 2 → 1 | 配置互转 + 脱敏统一为场景切换 |
+| `color-toolkit` | 2 → 1 | 颜色转换 + 渐变生成，共享取色器 |
+| `cron-toolkit` | 2 → 1 | 速查作为生成器的参考场景 |
+| `url-toolkit` | 2 → 1 | 编解码 + 解析重建合并 |
+
+### 批次 E · 开发者高频新增（8 项，91 → 99）
+
+| ID | 工具 | 分类 | 输入 → 输出 | 与现有工具的边界 |
+|---|---|---|---|---|
+| `git-command-scenario` | Git 场景命令生成 | 后端 | rebase / stash / cherry-pick / submodule 选项 → 可审查命令 | `command-cheat` 是速查表，本工具按场景生成完整命令 |
+| `http-header-builder` | 响应头生成器 | 前端 | CORS / 缓存 / 安全头勾选 → Nginx / Spring 片段 | `http-status` 只解释状态码，不生成配置 |
+| `sql-ddl-gen` | MySQL DDL 生成 | 后端 | 字段 / 索引 / 注释 → 显式列定义 DDL | `mybatis-xml-gen` 生成 Mapper，`sql-format` 只格式化 |
+| `env-diff` | 环境配置差异对照 | 运维 | 两份 `.env` → 新增 / 删除 / 值变更 + 脱敏预览 | `i18n-key-diff` 针对双语词条，`env-check` 针对单文件校验 |
+| `k8s-manifest-gen` | K8s 清单生成 | 运维 | 应用名 / 端口 / 副本 / 探针 → Deployment + Service YAML | `docker-compose-gen` 只覆盖单机编排 |
+| `mock-data-gen` | Mock 数据生成 | 生成器 | 字段类型规则 → 批量 JSON 样本 | `uuid` / `password` 是单值生成，不做结构化样本 |
+| `nginx-log-stats` | Nginx 日志本地统计 | 运维 | access.log → PV / UV / 状态码 / 耗时分布 | `log-pattern-extractor` 做模式与脱敏，不做聚合统计 |
+| `markdown-frontmatter` | Frontmatter 生成与校验 | 文本 | 元数据表单 / YAML → frontmatter 片段与校验结果 | `skill-validator` 只校验 SKILL.md 结构 |
+
+### 实施约束
+
+1. 批次 D 每个合并工具必须保留旧 hash 路由别名，并新增「旧路由直达场景」测试。
+2. 批次 E 沿用 `roadmap-common.js` 工厂与 `p0-common.js` 安全助手；命令类只生成不执行。
+3. 镜像地址具有时效性：每半年复核一次 `mirror-common.js`，失效地址下线并在 RELEASE_NOTES 说明；不得在离线工具内做联网探测。
+4. 每批完成后更新 README 工具矩阵、RELEASE_NOTES 与首页静态兜底数字，并跑全量 `npm test` + 双语键对齐。
