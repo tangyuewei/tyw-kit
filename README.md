@@ -5,7 +5,7 @@
 **给 AI 编程用的「上下文工作台」——把需求、代码、Diff、配置加工成 Agent 能直接吃的结构化输入。**
 
 [![Deploy](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml/badge.svg)](https://github.com/tangyuewei/tyw-kit/actions/workflows/deploy.yml)
-[![Tools](https://img.shields.io/badge/tools-59-brightgreen.svg)](#工具矩阵)
+[![Tools](https://img.shields.io/badge/tools-72-brightgreen.svg)](#工具矩阵)
 [![i18n](https://img.shields.io/badge/i18n-中文%20%2F%20English-orange.svg)](#中英文与移动端)
 
 [在线使用](https://tools.tangyuewei.com) · [报告问题](https://github.com/tangyuewei/tyw-kit/issues)
@@ -40,7 +40,7 @@
 | Schema 转换器 | JSON ↔ YAML ↔ TS interface / JSON Schema 多向转换 |
 | 正则解释器 | 逐段词法解释、flags 说明与回溯风险提示 |
 
-### 传统开发工具（51 个）
+### 传统开发工具（64 个）
 
 覆盖前端、后端、运维、数据编解码、文本处理、生成器、开发参考八大分类，详见下方工具矩阵。
 
@@ -61,16 +61,16 @@ HTML 实体 · CSS 单位转换 · 颜色与渐变生成 · Flex / Grid 代码�
 </details>
 
 <details>
-<summary><b>后端工具 · 10</b></summary>
+<summary><b>后端工具 · 16</b></summary>
 
-URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码
+URL 编解码 · Cron 速查 · 中文编码转换 · JSON ↔ XML · SQL 格式化 / 压缩 · 文本转义三合一 · Go struct ↔ JSON 标签 · Java 异常堆栈解析 · MIME / Content-Type 速查 · Basic Auth 编解码 · Spring 配置互转 · 配置脱敏 · Maven 命令生成 · Maven 镜像配置 · 本地 JAR 安装 · 依赖树命令
 
 </details>
 
 <details>
-<summary><b>运维工具 · 10</b></summary>
+<summary><b>运维工具 · 17</b></summary>
 
-Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成
+Linux 权限转换 · 命令行速查 · Docker Compose 片段生成 · 连接池参数估算 · Redis Key 命名与 TTL 速查 · MQ 消息体格式化 · Elasticsearch Query DSL 模板 · 端口与服务速查 · .env 格式校验 · Nginx 配置片段生成 · SSH 命令生成 · 文件上传 / 下载 · SSH Config 生成 · 防火墙端口规则 · MySQL 客户端命令 · Redis 客户端命令 · Java 启停脚本
 
 </details>
 
@@ -108,7 +108,7 @@ index.html                  页面入口与静态文案（data-i18n 标记）
 assets/css/main.css         视觉系统、响应式、reduced-motion 降级
 assets/js/core.js           工具注册中心、UI 助手、i18n 基础设施
 assets/js/app.js            首页渲染、分类/Tab/搜索、命令面板、hash 路由
-assets/js/tools/*.js        10 个工具模块，按分类组织
+assets/js/tools/*.js        16 个工具模块 + 1 个 P0 公共助手，按分类组织
 ```
 
 - **工具注册**：`window.TywKit.register({ id, name, desc, icon, tags, category, html, init })`。
@@ -118,7 +118,7 @@ assets/js/tools/*.js        10 个工具模块，按分类组织
 
 ## 中英文与移动端
 
-- **双语**：右上角 `EN` / `中` 切换，`localStorage` 持久化；zh/en 各 **1693** 条词条一一对应，搜索关键词双语可命中。
+- **双语**：右上角 `EN` / `中` 切换，`localStorage` 持久化；zh/en 各 **1945** 条词条一一对应，搜索关键词双语可命中。
 - **纯数据不翻译**：HTTP 状态码说明、命令速查、端口表、GBK 字库等静态数据保留原文；示例输入（如「你好 tyw」）保持原样。
 - **移动端**：覆盖 320–820px，双栏转单列、统计 2×2、chip 横滚、按钮 ≥44px、输入字号统一 16px（防止 iOS Safari 聚焦缩放）。
 - **可访问性**：支持 `prefers-reduced-motion` 降级，动效关闭后内容依然完整可见。
@@ -133,7 +133,7 @@ npm run test:watch   # 开发时监听文件变化
 
 测试在 happy-dom 中按 `index.html` 的顺序加载真实工具脚本，通过渲染工具 HTML、调用 `init()`、点击按钮 / 触发 input 事件断言输出，覆盖纯本地转换、边界条件与 i18n 渲染。测试不改动生产代码，也不需要网络。
 
-验收采用浏览器实测：遍历全部 59 工具的 `[data-a]` 按钮，默认输入与清空输入各触发一轮（覆盖成功与错误分支），检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。
+验收采用浏览器实测：遍历全部 72 工具的 `[data-a]` 按钮，默认输入与清空输入各触发一轮（覆盖成功与错误分支），检查渲染后 DOM 的 `textContent` 与 `placeholder` / `title` / `aria-label` 属性。新增的 13 个 P0 工具另有 20 项专项单测，覆盖命令模板、风险确认、i18n 与静态接入。
 
 ## 部署
 
@@ -165,6 +165,13 @@ npm run test:watch   # 开发时监听文件变化
 | `assets/js/tools/web.js` | 5 个 Web/设备工具（URL 解析/Slug/Basic Auth/设备信息/SVG） |
 | `assets/js/tools/{frontend,backend,ops}.js` | 前端 12 / 后端 10 / 运维 10 个传统工具 |
 | `assets/js/tools/{format,text,gen}.js` | 编解码 4 / 文本 3 / 生成器 4 个工具 |
+| `assets/js/tools/p0-common.js` | P0 工具公共助手：i18n、表单构造、风险提示、命令转义 |
+| `assets/js/tools/springboot.js` | Spring 配置互转、配置脱敏 |
+| `assets/js/tools/maven.js` | Maven 命令、镜像配置、本地 JAR 安装、依赖树 |
+| `assets/js/tools/remoteops.js` | SSH 命令、scp/rsync 文件传输、SSH Config |
+| `assets/js/tools/securityops.js` | 防火墙端口规则 |
+| `assets/js/tools/databaseops.js` | MySQL / Redis 客户端命令 |
+| `assets/js/tools/deployops.js` | Java 启停脚本与 systemd 常用命令 |
 
 ## 作者
 

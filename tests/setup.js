@@ -24,9 +24,22 @@ for (const key of browserGlobals) {
 
 const scripts = [
   'assets/js/core.js',
+  'assets/js/tools/ai.js',
   'assets/js/tools/format.js',
   'assets/js/tools/text.js',
+  'assets/js/tools/gen.js',
+  'assets/js/tools/frontend.js',
+  'assets/js/tools/backend.js',
+  'assets/js/tools/ops.js',
   'assets/js/tools/convert.js',
+  'assets/js/tools/web.js',
+  'assets/js/tools/p0-common.js',
+  'assets/js/tools/springboot.js',
+  'assets/js/tools/maven.js',
+  'assets/js/tools/remoteops.js',
+  'assets/js/tools/securityops.js',
+  'assets/js/tools/databaseops.js',
+  'assets/js/tools/deployops.js',
 ];
 
 for (const src of scripts) {
