@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Wrangler / Cloudflare 本地状态与缓存
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# 环境变量与密钥（切勿提交）
+.env
+.env.*
+!.env.example
+
+# Node（本项目当前无构建步骤，预留以防将来引入）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
