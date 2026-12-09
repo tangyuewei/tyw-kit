@@ -1,9 +1,7 @@
-# Cloudflare Pages / Wrangler 配置 —— TywKit 静态工具站
-# 项目纯静态（HTML/CSS/JS），无构建步骤，输出目录就是仓库根目录。
+# Cloudflare Workers Builds / Wrangler 配置 —— TywKit 静态工具站
+# 项目纯静态（HTML/CSS/JS），无构建步骤，静态资源目录就是仓库根目录。
 name = "tyw-kit"
-pages_build_output_dir = "."
 compatibility_date = "2026-12-09"
 
-# 注意：自定义域名 tools.tangyuewei.com 请在
-# Cloudflare Dashboard → Pages → 项目 tyw-kit → Custom domains 中添加；
-# 仓库内保留的 CNAME 文件（内容为 tools.tangyuewei.com）供其它静态托管平台兼容使用。
+[assets]
+directory = "."

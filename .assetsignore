@@ -1,0 +1,14 @@
+# 非站点文件：不上传到 Workers Static Assets
+.git/**
+.github/**
+node_modules/**
+tests/**
+.assetsignore
+.gitignore
+.nojekyll
+README.md
+RELEASE_NOTES.md
+package.json
+package-lock.json
+vitest.config.mjs
+wrangler.toml
