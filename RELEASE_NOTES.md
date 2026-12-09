@@ -1,0 +1,59 @@
+# TywKit v1.0.0
+
+**给 AI 编程用的「上下文工作台」**——把需求、代码、Diff、配置加工成 Agent 能直接吃的结构化输入。59 个工具，全部在浏览器本地计算，不上传、无账号、零构建。
+
+在线使用：https://tools.tangyuewei.com
+
+---
+
+## 本版亮点
+
+### AI 编程工具（8 个）
+
+- **Prompt 构造器**：23 个技术角色 × 18 个场景模板，变量槽 + 七段式结构合并
+- **Token 预算器**：CJK / 英文 / 代码 / emoji 启发式估算，上下文窗口占用与剩余预算
+- **上下文打包器**：多文件卡片 → 结构化 XML 上下文包，支持 token 标注与敏感文件跳过
+- **Agent 配置生成器**：生成 `AGENTS.md` / `CLAUDE.md` / `SKILL.md` 骨架
+- **Diff 交接生成器**：`git diff` → Commit Message 或 Code Review Prompt
+- **Spec 骨架生成器**：一句话需求 → `spec.md` / `plan.md` / `tasks.md` 三件套
+- **Schema 转换器**：JSON ↔ YAML ↔ TS interface / JSON Schema 多向转换
+- **正则解释器**：逐段词法解释、flags 说明与回溯风险提示
+
+### 传统开发工具（51 个）
+
+前端 12 · 后端 10 · 运维 10 · 数据编解码 12 · 文本处理 3 · 生成器 4，覆盖日常开发高频场景。
+
+本版新增 13 个常用工具：整数进制、列表转换、JSON↔CSV、XML/YAML/TOML 格式化与互转、文件↔Base64、Markdown→HTML、URL 解析、URL Slug、Basic Auth、设备信息、SVG 占位图。
+
+---
+
+## 主要改进
+
+- **中英文双语**：右上角一键切换，`localStorage` 持久化；zh/en 各 1693 条词条一一对应，搜索关键词双语可命中。
+- **移动端适配**：覆盖 320–820px，双栏转单列、统计 2×2、按钮 ≥44px、输入字号统一 16px（防 iOS 缩放）。
+- **工具间 handoff**：Schema → Compose、Diff → Commit Prompt、正则 → 正则解释器等一键串联。
+- **安全**：所有计算在浏览器内完成；Markdown 预览先转义再生成白名单标签，无 `innerHTML` 拼接用户数据。
+- **可访问性**：支持 `prefers-reduced-motion`，动效关闭后内容完整可见。
+
+---
+
+## 质量验收
+
+- 独立浏览器实测 **20/20 Case 全绿**，0 阻塞项。
+- 59 工具 × 572 次按钮动作（默认输入 + 清空输入双轮，覆盖成功与错误分支），白名单外中文残留 0、console.error 0。
+- 11 个 JS 文件 `node --check` 全绿；59 个 hash 路由直接打开 `init()` 零异常。
+- 13 个新工具核心功能抽查通过（整数 FF→255、Markdown `<script>` 安全转义等）。
+- Vitest 单测基础设施就绪（`npm test`）。
+
+---
+
+## 使用方式
+
+```bash
+git clone https://github.com/tangyuewei/tyw-kit.git
+cd tyw-kit
+python3 -m http.server 8080
+# 打开 http://localhost:8080
+```
+
+无需 `npm install`——站点本身零依赖、零构建。详见 [README.md](https://github.com/tangyuewei/tyw-kit/blob/main/README.md)。
